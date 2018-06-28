@@ -3,3 +3,5 @@ Welcome to the Project Euclid Wiki. These pages are primarily intended for indep
 Please refer to the sidebar (on the right) for details on the On-boarding process, running your first ADF copy activity, high level concepts, background information, and working with samples.
 
 If you are looking for more information on Project Euclid, please [contact us](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Contact-Us). We want to here from you!
+
+Click [here](https://github.com/OfficeDev/EuclidSampleAppExternal/raw/master/docs/ProjectEuclidOverviewDeck.pptx) for the Project Euclid Overview Deck
