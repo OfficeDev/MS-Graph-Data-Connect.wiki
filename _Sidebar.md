@@ -8,7 +8,7 @@
 
 [On-boarding](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/On-boarding)
 
-[First activity]()
+[Try a managed application](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Try-a-managed-application)
 
 #### Help
 
