@@ -6,7 +6,7 @@
 
 #### Get Up & Running
 
-[On-boarding]()
+[On-boarding](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/On-boarding)
 
 [First activity]()
 
