@@ -1,5 +1,3 @@
-# Contact Us
-
 Please send any question/feedback to [O365Analytics@microsoft.com](mailto:o365analytics@microsoft.com).
 
 Follow the guidelines below to provide us info for some of the common scenarios.
