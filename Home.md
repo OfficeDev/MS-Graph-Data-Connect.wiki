@@ -4,4 +4,4 @@ Please refer to the sidebar (on the right) for details on the On-boarding proces
 
 If you are looking for more information on Project Euclid, please [contact us](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Contact-Us). We want to here from you!
 
-Click [here](https://github.com/OfficeDev/EuclidSampleAppExternal/raw/master/docs/ProjectEuclidOverviewDeck.pptx) for the Project Euclid Overview Deck
+Click [here](https://github.com/OfficeDev/EuclidSampleAppExternal/raw/master/docs/ProjectEuclidOverviewDeck.pptx) to download the Project Euclid Overview Deck
