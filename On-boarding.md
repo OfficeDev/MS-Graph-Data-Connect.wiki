@@ -1,6 +1,6 @@
 To start prototyping you need to first onboard a test office tenant and an azure subscription
 
-## Onboarding steps
+## Steps
 
 1. Create an enterprise tenant at <https://demos.microsoft.com>. Sign in with your account that is registered as a Microsoft Partner.
 2. Log in with that demo admin account at <https://portal.azure.com>.
