@@ -15,16 +15,11 @@ If your deployment fails send us:
 
 1. Go to the resource group where you tried to install the resources via ARM template.
 2. Click on the deployments link.
-
-   ![](./images/contactus-deployment-1.png)
-
+![](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/images/contactus-deployment-1.png)
 3. Click on the deployment that failed.
-
-   ![](./images/contactus-deployment-2.png)
-
+![](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/images/contactus-deployment-2.png)
 4. Details and Correlation ID are highlighted.
-
-   ![](./images/contactus-deployment-3.png)
+![](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/images/contactus-deployment-3.png)
 
 ## Pipeline Failures
 
@@ -36,9 +31,6 @@ If your Azure Data Factory pipeline fails send us:
 ##### How to find this info?
 
 1. Click the `View Activity Runs` button.
-
-   ![](./images/contactus-pipeline-1.png)
-
+![](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/images/contactus-pipeline-1.png)
 2. Provide us with the Error and the RunID of copy activities that failed.
-
-   ![](./images/contactus-pipeline-2.png)
+![](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/images/contactus-pipeline-2.png)
