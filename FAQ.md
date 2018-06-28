@@ -1,4 +1,4 @@
-Please use this as a general guide for answers to frequently asked questions. We aim to keep this up-to-date, however, if we cannot answer your question here, then please follow the guidelines here to reach out to us [Contact Us](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/Contact-Us.md).
+Please use this as a general guide for answers to frequently asked questions. We aim to keep this up-to-date, however, if we cannot answer your question here, then please follow the guidelines here to reach out to us [contact Us](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Contact-Us).
 
 ### What is Euclid?
 
