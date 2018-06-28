@@ -12,6 +12,6 @@
 
 #### Help
 
-[FAQ]()
+[FAQ](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/FAQ)
 
 [Contact us](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Contact-Us)
