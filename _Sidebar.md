@@ -1,6 +1,8 @@
-[Home](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
+# [Overview](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
 
-### Key Ideas
+# Prerequisites
+ 
+#### Key Ideas
 
 [What is Project Euclid?](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/What-is-Project-Euclid%3F)
 
