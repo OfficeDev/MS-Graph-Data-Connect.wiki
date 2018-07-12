@@ -1,6 +1,8 @@
-# [Overview](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
+# Managed Access to Microsoft Graph in Microsoft Azure
 
-# Prerequisites
+## [Overview](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
+
+### Prerequisites
  
 #### Key Ideas
 
