@@ -6,13 +6,9 @@
 #### Prerequisites (https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
 #### On-boarding Process
 #### Run Azure Data Factory pipelines to copy Office365 Data 
-#### Create & Publish an Azure Managed Application to copy Office 365 data (@karan)
-####
-***
- Capabilities
-[What is Project Euclid?](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/What-is-Project-Euclid%3F)
-
-#### Get Up & Running
+#### Create & Publish an Azure Managed Application to copy Office 365 data 
+#### Capabilities
+[What is Project Euclid?](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/What-is-Project-Euclid%3F
 
 * [On-boarding](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/On-boarding)
 * [Try a managed application](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Try-a-managed-application)
