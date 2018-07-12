@@ -2,7 +2,7 @@
 
 ### [Overview](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
 
-### Prerequisites
+ ### 1. Prerequisites
  
 #### Key Ideas
 
