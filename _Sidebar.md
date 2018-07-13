@@ -3,7 +3,6 @@
 #### [Overview](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
 
 #### Table of Contents 
-***
 1. [Prerequisites](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
 2. [On-boarding Process](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/On-boarding)
     * Setup Tenant
@@ -15,9 +14,7 @@
     * UX Flow
 4. [Create & Publish an Azure Managed Application to copy Office 365 data](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
 5. [Capabilities](/https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
-***
-
 #### Help
-[FAQ](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/FAQ)  
-[Troubleshooting]()  
-[Contact us](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Contact-Us)
+* [FAQ](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/FAQ)  
+* [Troubleshooting]()  
+* [Contact us](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Contact-Us)
