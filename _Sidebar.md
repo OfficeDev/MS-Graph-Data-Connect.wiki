@@ -1,4 +1,3 @@
-## Managed Access to MS Graph
 #### [Overview](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
 #### Table of Contents 
 1. [Prerequisites](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
