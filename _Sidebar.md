@@ -3,7 +3,7 @@
 2. [On-boarding Process](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/On-boarding)
     * Setup Tenant
     * Setup Managed Access 
-3. [Run Azure Data Factory pipelines to copy Office365 Data](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
+3. [Run Azure Data Factory pipelines to copy Office365 Data](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office365-Data)
     * Prerequisities 
     * Data Flow 
     * Installation
