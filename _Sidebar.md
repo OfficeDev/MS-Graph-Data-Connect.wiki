@@ -1,6 +1,6 @@
 #### [Overview](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Overview)
 #### Table of Contents
-1. [Prerequisites](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki)
+1. [Prerequisites](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Prerequisites)
 2. [On-boarding Process](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/On-boarding)
     * Setup Tenant
     * Setup Managed Access 
