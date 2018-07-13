@@ -1,4 +1,4 @@
-# Managed Access to Microsoft Graph in Microsoft Azure
+## Managed Access to Microsoft Graph in Microsoft Azure
 #### Using Office 365 data with Azure analytics to build intelligent applications 
 
 ## Introduction 
