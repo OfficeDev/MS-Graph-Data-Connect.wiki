@@ -1,4 +1,4 @@
-To start prototyping you need to first onboard a test office tenant and an azure subscription
+To start prototyping you need to first onboard a tenant and an azure subscription
 
 ## Setup your Tenant
 If you haven't already done so, please fill out the Onboarding form every time you need to start using Managed Access for Microsoft Graph for a given tenant.
