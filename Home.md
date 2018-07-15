@@ -9,4 +9,4 @@ We welcome contributions by submitting bug reports, suggesting new features, com
 
 Please refer to the sidebar (on the right) for details on the On-boarding process, running your first ADF copy activity, key concepts, background information, and working with samples.
 
-If you are looking for more information, please [contact us](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Contact-Us). We want to hear from you!
+If you are looking for more information, please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us). We want to hear from you!
