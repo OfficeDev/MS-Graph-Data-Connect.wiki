@@ -1,7 +1,6 @@
 #### Table of Contents
 1. [On-boarding Process](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding)
-    * Setup Tenant
-    * Setup Managed Access 
+    * Enable Managed Access to Microsoft Graph in Microsoft Azure
 2. [Run Azure Data Factory pipelines to copy Office365 Data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data)
 3. [Create & Publish an Azure Managed Application to copy Office 365 data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki)
     * Prerequisities 
