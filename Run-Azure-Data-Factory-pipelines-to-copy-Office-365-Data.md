@@ -274,7 +274,7 @@ https://datafactoryv2.azure.com....&feature.office365=true
 ### Configure sink
 * Go to the Sink tab, and select + New to create a sink dataset.
  
-* In the New Dataset window, input "SQL" in the searchbox to filter the connectors, then select Azure Blob Storage, and then select Finish.  In this tutorial, you copy Office 365 data into an Azure Blob Storage.
+* In the New Dataset window, select Azure Blob Storage and then select Finish.  In this tutorial, you copy Office 365 data into an Azure Blob Storage.
  
 * On the General tab of the Properties window, in Name, enter OutputBlobDataset.
 * Go to the Connection tab of the Properties window. Next to the Linked service text box, select + New.
