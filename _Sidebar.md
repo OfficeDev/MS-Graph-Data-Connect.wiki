@@ -1,20 +1,19 @@
 #### Table of Contents
-1. [Prerequisites](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Prerequisites)
-2. [On-boarding Process](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding)
+1. [On-boarding Process](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding)
     * Setup Tenant
     * Setup Managed Access 
-3. [Run Azure Data Factory pipelines to copy Office365 Data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data)
-4. [Create & Publish an Azure Managed Application to copy Office 365 data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki)
+2. [Run Azure Data Factory pipelines to copy Office365 Data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data)
+3. [Create & Publish an Azure Managed Application to copy Office 365 data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki)
     * Prerequisities 
     * Data Flow 
     * [Installation](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki)
-5. [Capabilities](/https://github.com/OfficeDev/ManagedAccessMSGraph/wiki)
+4. [Capabilities](/https://github.com/OfficeDev/ManagedAccessMSGraph/wiki)
     * Datasets
     * ADF Sinks
     * User Selection
     * Filters
     * Data Regions
 #### Help
-* [FAQ](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/FAQ)  
+* [FAQ](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/FAQ)  
 * [Troubleshooting]()  
-* [Contact us](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Contact-Us)
+* [Contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us)
