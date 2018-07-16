@@ -6,7 +6,7 @@
     * Prerequisities 
     * Data Flow 
     * [Installation](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki)
-4. [Capabilities](/https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities)
+4. [Capabilities](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities)
     * Datasets
     * ADF Sinks
     * User Selection
