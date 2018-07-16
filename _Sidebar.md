@@ -9,7 +9,7 @@
     * [Installation](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki)
 4. [Capabilities](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities)
     * [Datasets](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#datasets)
-    * [ADF Sinks]((https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#adf-sinks)
+    * [ADF Sinks](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#adf-sinks)
     * [User Selection](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#user-selection)
     * [Filters](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#filters)
     * [Data Regions](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#data-regions)
