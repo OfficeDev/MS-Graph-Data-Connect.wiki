@@ -228,13 +228,14 @@ Listed below are samples that should enable you bootstrap into successfully copy
 
 1. [Creating pipelines via the ADF UX](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Using-Azure-Data-Factory-UI-to-configure-pipeline-for-copying-Office-365-data-into-Azure)
 2. [Creating pipelines via Powershell](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) - The following include samples to do the following and more! 
-     * Hello World Sample
-     * Incremental sync using
-           * SQL watermark table
-           * Tumbling Window Trigger 
-     * Samples for different support sinks
-           * Azure Blob
-           * ADLS Gen 2
+   * Hello World Sample
+   * Incremental sync using
+       * SQL watermark table
+       * Tumbling Window Trigger 
+   * Samples for different support sinks
+       * Azure Blob
+       * ADLS
+       * ADLS Gen 2
 
 If you have requests for other samples or would like to contribute, please reach out to us [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us)
       
