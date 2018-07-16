@@ -226,8 +226,8 @@ For a full list of sections and properties available for defining activities, se
 
 Listed below are samples that should enable you bootstrap into successfully copying data from Office 365.
 
-1. [Creating pipelines via the ADF UX](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Using-Azure-Data-Factory-UI-to-configure-pipeline-for-copying-Office-365-data-into-Azure)
-2. [Creating pipelines via Powershell](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) - The following include samples to do the following and more! 
+1. [Create a pipeline via the ADF UX](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Using-Azure-Data-Factory-UI-to-configure-pipeline-for-copying-Office-365-data-into-Azure)
+2. [Create a pipeline via Powershell](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) - The following include samples to do the following and more! 
    * Hello World Sample
    * Incremental sync using
        * SQL watermark table
