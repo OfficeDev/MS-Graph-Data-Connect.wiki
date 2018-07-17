@@ -19,7 +19,7 @@ This gives users Just Enough Access (JEA) to perform the task at hand.
 8. Open "Managed access for Microsoft Graph in Microsoft Azure Preview" (If you don’t see "Managed access for Microsoft Graph in Microsoft Azure Preview" in the list, please contact us.)
 9. Flip the switch to "On"
 10. Enter a mail enabled security group (E.g. approvers@contoso.com) under "Group of users to make approval decisions"
-11 Click "Save"
+11. Click "Save"
 12. Wait until the settings update confirmation message is displayed (E.g. "Managed access for Microsoft Graph in Microsoft Azure Preview settings have been updated.")
 
 Here are images of the user interface:
