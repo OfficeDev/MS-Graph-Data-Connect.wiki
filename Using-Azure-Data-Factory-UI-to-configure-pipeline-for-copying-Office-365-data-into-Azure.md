@@ -87,7 +87,7 @@ In the top toolbar, select Publish All. This action publishes entities (datasets
 * To see activity runs associated with the pipeline run, select the View Activity Runs link in the Actions column. In this example, there is only one activity, so you see only one entry in the list. For details about the copy operation, select the Details link (eyeglasses icon) in the Actions column.
 ![View activity runs](https://github.com/OfficeDev/ManagedAccessMSGraph/blob/master/docs/images/activity%20runs.png)
 
-* If this is the first time you are requesting data for this context, you will see the status as “RequesetingConsent”. For steps on how to approve the request using Privileged Access Management, see [Privileged Access Management](https://docs.microsoft.com/en-us/Office365/Enterprise/privileged-access-management-in-office-365#managed-access-to-microsoft-graph-in-microsoft-azure).
+* If this is the first time you are requesting data for this context, you will see the status as “RequestingConsent”. For steps on how to approve the request using Privileged Access Management, see [Privileged Access Management](https://docs.microsoft.com/en-us/Office365/Enterprise/privileged-access-management-in-office-365#managed-access-to-microsoft-graph-in-microsoft-azure).
  
 * Once the consent is provided, the pipeline run will show as completed.
 ![Validate](https://github.com/OfficeDev/ManagedAccessMSGraph/blob/master/docs/images/validate.png)
