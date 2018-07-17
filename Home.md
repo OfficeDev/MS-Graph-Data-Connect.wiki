@@ -7,10 +7,12 @@ Managed Access to Microsoft Graph in Microsoft Azure brings Office 365 data and 
 
 Please refer to the sidebar (on the right) for details on the how to [configure your environment](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) for Managed Access to Microsoft Graph in Microsoft Azure, key concepts, background information, and samples with step-by-step tutorial.
 
-Managed Access to Microsoft Graph in Microsoft Azure caters to two primary personas.
+Managed Access to Microsoft Graph in Microsoft Azure caters to two primary personas: ISVs building intelligent applications for all Office 365 customers; enterprise developers building intelligent applications on top of their own Office 365 data for everyone inside of their organization.
 
 ### Develop a pipeline with Office 365 data
-This system enables developers to create new types of applications based on Office 365 data using the best tooling inside Microsoft Azure. Developers can use Azure Data Factory to move data into Azure Data Lake Generation 1 or Generation 2 or Azure Blob Storage. Once the data resides there, developers can then process the data (using Azure Data Lake Analytics for example) or move it into an additional store, like Azure SQL Database. This data can then be utilized to service your application's end user scenario. 
+This system enables developers to create new types of applications based on Office 365 data using the best tooling inside Microsoft Azure. Developers can use Azure Data Factory to move Office 365 data into popular Azure data stores: Azure Data Lake Generation 1, Generation 2 or Azure Blob Storage. Once the data resides there, developers can then process the data (using Azure Data Lake Analytics for example) or move it into an additional store, like Azure SQL Database. This data can then be utilized to service your application's end user scenario. 
+
+Before the Azure Data Factory pipeline can move data from Office 365, a data request consent is sent to customer's Office 365 administrator designated data approvers.  Data movement begins only upon approval by the data approvers. 
 
 To get started developing with our platform, reference our getting started section on [setting up an ADF pipeline with Office 365 data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data). 
 
