@@ -92,104 +92,13 @@ The predicate expression is defined as two predicates joined by an AND operator.
                     "name": "ReceivedDateTime",
                     "type": "datetime"
                 },
-                {
-                    "name": "SentDateTime",
-                    "type": "datetime"
-                },
-                {
-                    "name": "HasAttachments",
-                    "type": "boolean"
-                },
-                {
-                    "name": "InternetMessageId",
-                    "type": "string"
-                },
-                {
-                    "name": "Subject",
-                    "type": "string"
-                },
-                {
-                    "name": "Importance",
-                    "type": "string"
-                },
-                {
-                    "name": "ParentFolderId",
-                    "type": "string"
-                },
-                {
-                    "name": "Sender",
-                    "type": "string"
-                },
-                {
-                    "name": "From",
-                    "type": "string"
-                },
-                {
-                    "name": "ToRecipients",
-                    "type": "string"
-                },
-                {
-                    "name": "CcRecipients",
-                    "type": "string"
-                },
-                {
-                    "name": "BccRecipients",
-                    "type": "string"
-                },
-                {
-                    "name": "ReplyTo",
-                    "type": "string"
-                },
-                {
-                    "name": "ConversationId",
-                    "type": "string"
-                },
-                {
-                    "name": "UniqueBody",
-                    "type": "string"
-                },
-                {
-                    "name": "IsDeliveryReceiptRequested",
-                    "type": "boolean"
-                },
-                {
-                    "name": "IsReadReceiptRequested",
-                    "type": "boolean"
-                },
-                {
-                    "name": "IsRead",
-                    "type": "boolean"
-                },
-                {
-                    "name": "IsDraft",
-                    "type": "boolean"
-                },
-                {
-                    "name": "WebLink",
-                    "type": "string"
-                },
+                ...
                 {
                     "name": "CreatedDateTime",
                     "type": "datetime"
                 },
                 {
-                    "name": "LastModifiedDateTime",
-                    "type": "datetime"
-                },
-                {
-                    "name": "ChangeKey",
-                    "type": "string"
-                },
-                {
-                    "name": "Categories",
-                    "type": "string"
-                },
-                {
-                    "name": "Id",
-                    "type": "string"
-                },
-                {
-                    "name": "Attachments",
+                    "name": "Attachments", 
                     "type": "string"
                 }
             ],
