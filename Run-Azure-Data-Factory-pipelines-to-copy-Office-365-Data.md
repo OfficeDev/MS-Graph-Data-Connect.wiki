@@ -1,11 +1,11 @@
 Azure Data Factory allows you to bring the rich organizational data in your Office 365 tenant into Azure in a scalable way and build analytics applications and extract insights based on these valuable data assets.  Integration with Privileged Access Management provides secured access control for the valuable curated data in Office 365.  For more information on Managed Access to Microsoft Graph in Microsoft Azure, please refer to this link.
 
 This article outlines how to use the Copy Activity in Azure Data Factory to copy data from Office 365 into Azure.  It builds on the [copy activity overview article](https://docs.microsoft.com/en-us/azure/data-factory/copy-activity-overview) that presents a general overview of copy activity.
-Supported Scenarios
 
 For now, you can only copy data from Office 365 into [Azure Blob Storage](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-blob-storage), [Azure Data Lake Storage Gen1](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-data-lake-store), and [Azure Data Lake Storage Gen2 (Preview)](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-data-lake-storage) in [JSON format](https://docs.microsoft.com/en-us/azure/data-factory/supported-file-formats-and-compression-codecs#json-format) (type setOfObjects).  If you want to load Office 365 into other types of data stores or in other formats, please [let us know](https://feedback.azure.com/forums/270578-data-factory).
 
 ## Important
+    
 * Only Office 365 tenants located in North American Office 365 region are supported at this time.
 * The Azure subscription containing the data factory and the sink data store must be under the same Azure Active Directory (Azure AD) tenant as Office 365.
 * The Azure subscription containing the data factory and the sink data store must be located in the East US 2 region.  
