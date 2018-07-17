@@ -5,10 +5,7 @@
     * [Linked Service Properties](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data#linked-service-properties)
     * [Data Set Properties](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data#dataset-properties)
     * [Samples](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data#samples)
-3. [Publish an Azure Managed Application to copy Office 365 data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/publish-an-Azure-Managed-Application-to-copy-office-365-data)
-    * Prerequisites 
-    * Data Flow 
-    * [Installation](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki)
+3. [Publish an Azure Managed Application to copy Office 365 data](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ManagedApp)
 4. [Capabilities](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities)
     * [Datasets](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#datasets)
     * [ADF Sinks](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#adf-sinks)
