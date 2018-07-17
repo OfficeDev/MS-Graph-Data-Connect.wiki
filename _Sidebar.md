@@ -17,5 +17,6 @@
     * [Data Regions](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#data-regions)
 #### Help
 * [FAQ](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/FAQ)  
-* [Troubleshooting]()  
+* [Troubleshooting](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Troubleshooting)
+    * [Errors](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Troubleshooting#errors)
 * [Contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us)
