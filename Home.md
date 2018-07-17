@@ -7,7 +7,9 @@ Managed Access to Microsoft Graph in Microsoft Azure brings Office 365 data and 
 
 Please refer to the sidebar (on the right) for details on the how to [configure your environment](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) for Managed Access to Microsoft Graph in Microsoft Azure, key concepts, background information, and samples with step-by-step tutorial.
 
-Managed Access to Microsoft Graph in Microsoft Azure caters to two primary personas: ISVs building intelligent applications for all Office 365 customers; enterprise developers building intelligent applications on top of their own Office 365 data for everyone inside of their organization.
+Managed Access to Microsoft Graph in Microsoft Azure caters to two primary personas: 
+* ISVs building intelligent applications for all Office 365 customers
+* Enterprise developers building intelligent applications on top of their own Office 365 data for everyone inside of their organization.
 
 ### Develop a pipeline with Office 365 data
 This system enables developers to create new types of applications based on Office 365 data using the best tooling inside Microsoft Azure. Developers can use Azure Data Factory to move Office 365 data into popular Azure data stores: Azure Data Lake Generation 1, Generation 2 or Azure Blob Storage. Once the data resides there, developers can then process the data (using Azure Data Lake Analytics for example) or move it into an additional store, like Azure SQL Database. This data can then be utilized to service your application's end user scenario. 
