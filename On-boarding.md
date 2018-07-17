@@ -1,4 +1,4 @@
-Before using Office 365 data, an Office 365 Admin must take 2 actions:
+Before using Office 365 data, an Office 365 Admin must take 2 actions, both of which are related to this system's integration with [Privileged Access Management (PAM)](https://docs.microsoft.com/en-us/Office365/Enterprise/privileged-access-management-in-office-365#managed-access-to-microsoft-graph-in-microsoft-azure):
 1. Give consent to opt-in to Managed Access to Microsoft Graph in Azure in preview and allow data movement requests from Office 365 to Azure (i.e. keep full control over the data, but allow Azure resources to access it)
 2. Set an approver group within the Office 365 subscription. The approver group will be tasked with approving specific requests for access to data. Please note, only users with administrator access can approve requests, regardless of if they are in the approver group or not.
 
