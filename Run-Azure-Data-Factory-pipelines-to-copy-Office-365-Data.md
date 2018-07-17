@@ -8,17 +8,23 @@ For now, you can only copy data from Office 365 into [Azure Blob Storage](https:
     
 * Only Office 365 tenants located in North American Office 365 region are supported at this time.
 * The Azure subscription containing the data factory and the sink data store must be under the same Azure Active Directory (Azure AD) tenant as Office 365.
-* The Azure subscription containing the data factory and the sink data store must be located in the East US 2 region.  
+* The Azure subscription containing the data factory and the sink data store must be located in Azure US (East US 2, Central US, etc.).  
 * If you are loading Office 365 data into Azure Data Lake Storage Gen1 as destination, make sure you are using [service principal authentication](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-data-lake-store#using-service-principal-authentication) when defining the Linked Service to Azure Data Lake Storage Gen1 and not using [managed service identity authentication](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-data-lake-store#using-managed-service-identity-authentication).
 
 ## Prerequisites
 To copy data from Office 365 into Azure, you need to complete the following prerequisite steps:
 * Complete the onboarding steps described [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding).
 * Create and configure an Azure AD web application in Azure Active Directory.  For instructions, see [Create an Azure AD application](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal#create-an-azure-active-directory-application).
+   > **NOTE:** While creating credentials set the expiry to "Never Expire". Otherwise all installed instances of your azure marketplace application will fail once the creds expire.
+
 * Make note of the following values, which you will use to define the linked service for Office 365:
   * Tenant ID.  For instructions, see [Get tenant ID](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal#get-tenant-id).
   * Application ID and Application key.  For instructions, see [Get application ID and authentication key](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal#get-application-id-and-authentication-key).
   * Add the user identity who will be making the data access request as the owner of the Azure AD web application (from the Azure AD web application > Settings > Owners > Add owner).
+
+![Adding owner](https://github.com/OfficeDev/ManagedAccessMSGraph/blob/master/docs/images/managedapp-appowners.png)
+
+
 ## Getting started
 You can create a pipeline with a copy activity by using one of the following tools or SDKs.  Select a link to go to a tutorial with step-by-step instructions to create a pipeline with a copy activity. 
 * [Azure portal](https://docs.microsoft.com/en-us/azure/data-factory/quickstart-create-data-factory-portal)
@@ -37,11 +43,13 @@ The following properties are supported for Office 365 linked service:
 |Property       |Description                                |Required|
 |---------------|-------------------------------------------|:------:|
 |type|The type property must be set to: Office365|Yes|
-|office365TenantId|Azure tenant ID to which the Office 365 account belongs.|Yes|
+|office365TenantId|Azure AD tenant ID to which the Office 365 account belongs.|Yes|
 |servicePrincipalTenantId|Specify the tenant information under which your Azure AD web application resides.|Yes|
 |servicePrincipalId|Specify the application's client ID.|Yes|
 |servicePrincipalKey|Specify the application's key. Mark this field as a SecureString to store it securely in Data Factory.|Yes|
 |connectVia|The Integration Runtime to be used to connect to the data store.  If not specified, it uses the default Azure Integration Runtime.|No|
+
+   > **NOTE:** When publishing a managed application to the Azure Marketplace, the office365TenantId will be the installer's Azure AD tenant ID (which is the same as the Office 365 tenant ID) and the servicePrincipalTenantId will be the application developer's Azure AD tenant ID. 
 
 ### Example:  
     {  
@@ -228,14 +236,14 @@ Listed below are samples that should enable you to bootstrap into successfully c
 
 1. [Create a pipeline via the ADF UX](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Using-Azure-Data-Factory-UI-to-configure-pipeline-for-copying-Office-365-data-into-Azure)
 
-2. [Create a pipeline via Powershell](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) : The following include samples to do the following and more! 
+2. [Create a pipeline with ARM template and deploy with Powershell](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) : The following include samples to do the following and more! 
    * Hello World Sample
    * Incremental sync using
        * SQL watermark table
        * Tumbling Window Trigger 
    * Samples for different support sinks
        * Azure Blob
-       * ADLS
+       * ADLS Gen 1
        * ADLS Gen 2
 
 If you have requests for other samples or would like to contribute, please reach out to us [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us)
