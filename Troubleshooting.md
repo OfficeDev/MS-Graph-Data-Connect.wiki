@@ -6,7 +6,7 @@ _**UnauthorizedAccess**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|No OAuth identity or application to validate were found.|This error is surfaced when a valid OAuth identity is not passed to O365 via ADF. Please contact us to report this issue.|
+|No OAuth identity or application to validate were found.|This error is surfaced when a valid OAuth identity is not passed to O365 via ADF. Please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us) to report this issue.|
 |DataSet 'GroupMessageTable' is not supported for tenant xx||
 |"DataSet ""GroupMessageTable"" is not supported for tenant ""TenanatID"""|This error comes when not MSIT tenant is trying to run the public group extraction pipeline. And if tenant is MSIT and teble is not supported|
 
@@ -14,7 +14,7 @@ _**BadRequest**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|Office365LinkedService.ServicePrincipalTenantId should match Office365LinkedService. Office365TenantId.|"If this is a not a Marketplace application, please ensure that within the Office 365 Linked Service in your ARM template the following parameters are equal. servicePrincipalTenantId office365tenantId  If this is a Marketplace Application, please make sure that you have setup the application correctly as instructed [here](https://github.com/OfficeDev/EuclidSampleAppExternal/tree/master/ManagedApp)"|
+|Office365LinkedService.ServicePrincipalTenantId should match Office365LinkedService. Office365TenantId.|"If this is a not a Marketplace application, please ensure that within the Office 365 Linked Service in your ARM template the following parameters are equal. * servicePrincipalTenantId *office365tenantId  If this is a Marketplace Application, please make sure that you have setup the application correctly as instructed [here](https://github.com/OfficeDev/EuclidSampleAppExternal/tree/master/ManagedApp)"|
 |Failed to get a valid application from datavault because the installer identity or consumer name is empty|Failed because unable to find the identity of the installer or name of the consumer. Please ensure that these fields aren't empty.|
 |Failed to get a valid application from datavault because the privacy policy is empty|Failed because unable to find PrivacyPolicyLink for this managed application. Please ensure that this is correctly included in the ARM template.|
 |Failed because managed application kind is not supported|Only managed applications and service catalog applications are supported in having ManagedApplicationEnrollment. Please ensure if this is enrolled as a managed application then it is either a service catalog application or a market place application|
@@ -25,33 +25,33 @@ _**TenantLockboxInvalidStatus**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|Could not get TenantConsentStatus for RequestId [GUID]|Please contact us to report this issue.|
-|Unable to create a tenant consent request with RequestId [GUID]|Please contact us to report this issue.|
-|Tenant lockbox returned an invalid status (RequestId:[GUID])|Please contact us to report this issue.|
+|Could not get TenantConsentStatus for RequestId [GUID]|Please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us) to report this issue.|
+|Unable to create a tenant consent request with RequestId [GUID]|Please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us) to report this issue.|
+|Tenant lockbox returned an invalid status (RequestId:[GUID])|Please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us) to report this issue.|
 
 _**TenantLockboxConsentRequestFailed**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|Failed to create tenant consent request. RequestId:[GUID]|Please contact us to report this issue.|
+|Failed to create tenant consent request. RequestId:[GUID]|Please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us) to report this issue.|
 
 _**TenantLockboxConsentDenied**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|The tenant admin rejected the consent request with Id: [GUID]. ApproverComment:[Comment].|Reach out to the tenant admin to get him/her to approve the consent Resubmit a new pipeline to trigger a new tenant-consent|
+|The tenant admin rejected the consent request with Id: [GUID]. ApproverComment:[Comment].|1. Reach out to the tenant admin to get him/her to approve the consent 2. Resubmit a new pipeline to trigger a new tenant-consent|
 
 _**TenantLockboxConsentExpired**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|The tenant consent request expired before it was approved. RequestId [GUID]|Reach out to the tenant admin to get him/her to approve the consent within 24 hours Resubmit a new pipeline to trigger a new tenant-consent|
+|The tenant consent request expired before it was approved. RequestId [GUID]| 1. Reach out to the tenant admin to get him/her to approve the consent within 24 hours 2. Resubmit a new pipeline to trigger a new tenant-consent |
 
 _**TenantLockboxConsentRevoked**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|The tenant admin rejected the consent request with Id: [GUID]. ApproverComment:[Comment].|The consent was revoked after it was approved. Reach out to the tenant admin to know why Resubmit a new pipeline to trigger a new tenant-consent|
+|The tenant admin rejected the consent request with Id: [GUID]. ApproverComment:[Comment].|1. The consent was revoked after it was approved. 2. Reach out to the tenant admin to know why 3. Resubmit a new pipeline to trigger a new tenant-consent|
 
 _**TenantLockboxDisabled**_
 
@@ -63,5 +63,7 @@ _**ExpandUserGroupFailure**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|Group Expansion failed due to invalid uri.|Please contact us to report this issue.|
-|Group Expansion Failed.|"Ensure the specified groups contain users. Once validated, please contact us to report this issue."|
+|Group Expansion failed due to invalid uri.|Please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us) to report this issue.|
+|Group Expansion Failed.|"Ensure the specified groups contain users. Once validated, please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us) to report this issue."|
+
+
