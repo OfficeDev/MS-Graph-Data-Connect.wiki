@@ -42,7 +42,7 @@ In order to create a service catalog application, you need to perform the follow
 
 ### Step 1: Create a data factory with a pipeline to copy Office 365 data
 
-Please following the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data) to create a pipeline to move data from Office 365 into Azure.
+Please following the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data) to create a pipeline to move data from Office 365 into Azure. You should use the data factory to perform data processing to output intelligent data for consumption.
 
 Please save the ARM template created in this step. This will need to be used in the **mainTempate.json** for the service catalog deployment.
 
@@ -143,3 +143,7 @@ The ARM template created in Step 1, only deploys the resource for the trigger de
       "properties": {}
     },
 ```
+
+#### Publish
+
+Please see, [Publish a service catalog application](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#package-the-files) to publish the application.
