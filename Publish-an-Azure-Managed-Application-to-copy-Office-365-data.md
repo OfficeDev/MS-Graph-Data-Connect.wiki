@@ -144,6 +144,10 @@ The ARM template created in Step 1, only deploys the resource for the trigger de
     },
 ```
 
-#### Publish
+### Step 3: Publish
 
 Please see, [Publish a service catalog application](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#package-the-files) to publish the application.
+
+### Sample
+
+For a more detailed example, that creates a managed application using Office 365 data to expression relationship strength between employees in an organization and surfaces this via a website. Please look at the sample [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ManagedApp).
