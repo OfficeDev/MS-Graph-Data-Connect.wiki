@@ -50,7 +50,7 @@ Please save the ARM template created in this step. This will need to be used in 
 
 Please follow the instructions [here](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app) with the following modifications.
 
-### Office 365 Data Pipeline
+#### Office 365 Data Pipeline
 
 Please put the referenced ARM template in [Step 1]() in **mainTempate.json**
 
@@ -124,4 +124,22 @@ In your **mainTempate.json** this creates the destination Data Lake store in the
         }
       ]
     }
+```
+
+#### Schedule deployment to start trigger
+
+The ARM template created in Step 1, only deploys the resource for the trigger definition. In order, to invoke the trigger on app installation you will need to add the following to the the **mainTempate.json** for the same named trigger. 
+
+> * Unless, you have a preset time as your trigger start time, a parameter in the **createUiDefinition.json** can be used to pass in a desired start time to run your pipeline
+
+```
+    {
+      "type": "Microsoft.DataFactory/factories/triggers/status",
+      "name": "[concat(variables('dataFactoryName'), '/', variables('triggerName'), '/start')]",
+      "apiVersion": "2017-09-01-preview",
+      "dependsOn": [
+        "[concat('Microsoft.DataFactory/factories/', variables('dataFactoryName'), '/triggers/', variables('triggerName'))]"
+      ],
+      "properties": {}
+    },
 ```
