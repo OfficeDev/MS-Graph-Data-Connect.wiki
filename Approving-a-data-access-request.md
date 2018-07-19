@@ -1,5 +1,3 @@
-## Approving Data Access Request
-
 1. Open Microsoft Exchange Online PowerShell module
 2. Login with an account that's part of the approver group you created when you enabled Tenant Lockbox:
 
