@@ -48,7 +48,7 @@ Please save the ARM template created in this step. This will need to be used in 
 
 ### Step 2: Create a service catalog application
 
-Please follow the instructions [here](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app) with the following modifications.
+Please follow the instructions [here](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app) with the following 
 
 #### Office 365 Data Pipeline
 
@@ -150,4 +150,4 @@ Please see, [Publish a service catalog application](https://docs.microsoft.com/e
 
 ### Sample
 
-For a more detailed example, that creates a managed application using Office 365 data to expression relationship strength between employees in an organization and surfaces this via a website. Please look at the sample [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ManagedApp).
+For a more detailed example, that creates a managed application using Office 365 data to express, via a web application, the relationship strength between employees in an organization. Please look at the [WhoKnowsWho sample](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ManagedApp).
