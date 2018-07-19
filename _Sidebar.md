@@ -13,6 +13,10 @@
     * [User Selection](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#user-selection)
     * [Filters](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#filters)
     * [Data Regions](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#data-regions)
+#### Quick Links
+* [Approve a data access request](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Approving-a-data-access-request)
+* [Manage ADF piplines](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Azure-Data-Factory-Quick-Links)
+
 #### Help
 * [FAQ](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/FAQ)  
 * [Troubleshooting](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Troubleshooting)
