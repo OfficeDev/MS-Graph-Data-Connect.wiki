@@ -160,7 +160,7 @@ Refer [here](https://docs.microsoft.com/en-us/azure/data-factory/concepts-integr
 For extracting from Office365, ensure the data movement region determined above is in the same region where the Office365Tenant users' mailbox is located. Below is a mapping between the Office Region and the Azure Regions.
 
 | Office Region                    | Azure Region                                |
-|----------------------------------|---------------------------------------------|
+|==================================|=============================================|
 | **NAM**                          | EAST US                                     | 
 |                                  | EAST US 2                                   |
 |                                  | Central US                                  |
