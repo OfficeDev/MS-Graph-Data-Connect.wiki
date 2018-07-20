@@ -169,9 +169,7 @@ For extracting from Office365, ensure the data movement region determined above 
 |                                  | West Central US                             |
 |                                  | West US                                     |
 |                                  | West US 2                                   |
-|----------------------------------|---------------------------------------------|
 | **EUR**                          | North Europe                                |
 |                                  | West Europe                                 |
-|----------------------------------|---------------------------------------------|
 | **APAC**                         | East Asia                                   |
 |                                  | Southeast Asia                              | 
