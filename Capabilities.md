@@ -161,7 +161,7 @@ For extracting from Office365, ensure the data movement region determined above 
 
 | Office Region | Azure Region                                |
 |---------------|---------------------------------------------|
-| NAM           | EAST US                                     | 
+| <td rowspan=4> NAM </td>           | EAST US                                     | 
 |               | EAST US 2                                   |
 |               | Central US                                  |
 |               | North Central US                            |
