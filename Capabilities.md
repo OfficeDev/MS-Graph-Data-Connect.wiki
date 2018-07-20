@@ -159,13 +159,13 @@ In the `InputDataset`, you can add a `predicate` field under `typeProperties` of
 Refer [here](https://docs.microsoft.com/en-us/azure/data-factory/concepts-integration-runtime#integration-runtime-location) to understand how ADF computes the data movement region.
 For extracting from Office365, ensure the data movement region determined above is in the same region where the Office365Tenant users' mailbox is located. Below is a mapping between the Office Region and the Azure Regions.
 
-| Office Region | Azure Region                                |
-|---------------|---------------------------------------------|
-| <td rowspan=4> NAM </td>           | EAST US                                     | 
-|               | EAST US 2                                   |
-|               | Central US                                  |
-|               | North Central US                            |
-|               | South Central US                            |
-|               | West Central US                             |
-|               | West US                                     |
-|               | West US 2                                   |
+| Office Region                    | Azure Region                                |
+|----------------------------------|---------------------------------------------|
+| <td rowspan=8> NAM </td>         | EAST US                                     | 
+|                                  | EAST US 2                                   |
+|                                  | Central US                                  |
+|                                  | North Central US                            |
+|                                  | South Central US                            |
+|                                  | West Central US                             |
+|                                  | West US                                     |
+|                                  | West US 2                                   |
