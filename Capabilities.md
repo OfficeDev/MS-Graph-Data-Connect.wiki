@@ -15,9 +15,9 @@ If you would like to see additional data sets supported, please [let us know](ht
 
 ## ADF Sinks
 The following Sinks are supported for a copy activity with Office365 as the source:
-    - ADLS Gen1
-    - Blob
-    - ADLS Gen2
+- ADLS Gen1
+- Blob
+- ADLS Gen2
 Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) for samples for each sink type.
 
 ## User Selection
