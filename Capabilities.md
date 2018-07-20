@@ -18,6 +18,7 @@ The following Sinks are supported for a copy activity with Office365 as the sour
 - ADLS Gen1
 - Blob
 - ADLS Gen2
+
 Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) for samples for each sink type.
 
 ## User Selection
