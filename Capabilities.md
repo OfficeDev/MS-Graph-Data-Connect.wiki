@@ -13,6 +13,13 @@ If you would like to see additional data sets supported, please [let us know](ht
 |BasicDataSet_v0.SentItem_v0|This table contains the messages sent from each user's mailbox.|
 |BasicDataSet_v0.User_v0|This table contains user information (DisplayName, UserPrincipalName, etc). |
 
+## ADF Sinks
+The following Sinks are supported for a copy activity with Office365 as the source:
+    - ADLS Gen1
+    - Blob
+    - ADLS Gen2
+Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) for samples for each sink type.
+
 ## User Selection
 
 In the `SourceLinkedService`, you can specify a list of groups to reduce the scope of the pipeline from your company's tenant to only the members of the groups. To do so, add a new field `allowedGroups` under `typeProperties` and set this to a list of up to 10 groups' `Object Ids`. To see how to create a group, refer to [Create a group and add members in Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-groups-create-azure-portal).
