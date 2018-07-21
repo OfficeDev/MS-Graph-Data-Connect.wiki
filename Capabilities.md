@@ -1,4 +1,4 @@
-This document outlines a variety of different capabilities that our platform currently supports. 
+This document outlines a variety of different capabilities that the platform currently supports. 
 
 ## Datasets 
 Managed Access to Microsoft Graph in Microsoft Azure supports the following data sets today. To view the schemas for each data set, create a new data set in ADF and use the Schema tab to view it. More detailed steps are found in the UX walk through at the bottom of [Run Azure Data Factory pipelines to copy Office 365 Data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data). 
@@ -172,4 +172,23 @@ For extracting from Office365, ensure the data movement region determined above 
 | **EUR**                          | North Europe                                |
 |                                  | West Europe                                 |
 | **APAC**                         | East Asia                                   |
-|                                  | Southeast Asia                              | 
+|                                  | Southeast Asia                              |
+
+## Integration with Privileged Access Management
+Pipelines that extract data from Office365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) on how to set up the data access approver group. Approvals persist for 6 months. Pipelines will require approval the first time they run, and will not require approval thereafter for 6 months.
+
+Approval request emails will be sent to the each member of the approver group to notify them when new pipelines request access to extract Office data. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Approving-a-data-access-request) on how to approve requests. Approvers can approve or deny requests. Approvers can also revoke a previously approved request.
+> **NOTE:** In the future, approvers will be able to approve, deny, revoke and view all requests through the Office Admin portal.
+
+Every request will always include details about the data set and the users from whom data is being extracted.
+* `DataTable`: The data set being extracted (e.g Sent Items)
+* `Columns`: The list of columns being extracted from the data table (e.g Sent DateTime)
+* `AllowedGroups`: The group(s) of users against whom the pipeline is extracting data. If the list of groups is empty, then the pipeline is requesting access to data from ALL users in the tenant.
+* `OutputUri`: The output path in which the extracted data will be stored.
+
+There are also some fields in the request that will be available only in some cases.
+* Application Name and the Marketplace URI (available only for Azure Marketplace Applications)
+* Links to the application's privacy policy and terms of service (available only if the application provides it)
+* The compliance policies that the application promises to enforce, such as data encryption at rest in the output storage location. (available only for Azure Marketplace Applications)
+
+
