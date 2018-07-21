@@ -1,3 +1,6 @@
+Pipelines that extract data from Office365 into Azure must be approved by a member of a data access request approver group. 
+> **NOTE:** Data access requests can only be approved using the Exchange powershell module currently. In the future, approvals will also be possible through the Office Admin portal.
+
 1. Open Microsoft Exchange Online PowerShell module
 2. Login with an account that's part of the approver group you created when you enabled Tenant Lockbox:
 
