@@ -161,18 +161,9 @@ For extracting from Office365, ensure the data movement region determined above 
 
 | Office Region                    | Azure Region                                |
 |----------------------------------|---------------------------------------------|
-| **NAM**                          | EAST US                                     | 
-|                                  | EAST US 2                                   |
-|                                  | Central US                                  |
-|                                  | North Central US                            |
-|                                  | South Central US                            |
-|                                  | West Central US                             |
-|                                  | West US                                     |
-|                                  | West US 2                                   |
-| **EUR**                          | North Europe                                |
-|                                  | West Europe                                 |
-| **APAC**                         | East Asia                                   |
-|                                  | Southeast Asia                              |
+| **NAM**                          | EAST US 2                                   | 
+| **EUR**                          | West Europe                                 |
+| **APAC**                         | Southeast Asia                              |
 
 ## Integration with Privileged Access Management
 Pipelines that extract data from Office365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) on how to set up the data access approver group. Approvals persist for 6 months. Pipelines will require approval the first time they run, and will not require approval thereafter for 6 months, unless details about the pipeline (such as the data table being accessed) are changed.
