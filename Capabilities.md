@@ -175,7 +175,7 @@ For extracting from Office365, ensure the data movement region determined above 
 |                                  | Southeast Asia                              |
 
 ## Integration with Privileged Access Management
-Pipelines that extract data from Office365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) on how to set up the data access approver group. Approvals persist for 6 months. Pipelines will require approval the first time they run, and will not require approval thereafter for 6 months.
+Pipelines that extract data from Office365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) on how to set up the data access approver group. Approvals persist for 6 months. Pipelines will require approval the first time they run, and will not require approval thereafter for 6 month, unless details about the pipeline (such as the data table being accessed) are changed.
 
 Approval request emails will be sent to the each member of the approver group to notify them when new pipelines request access to extract Office data. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Approving-a-data-access-request) on how to approve requests. Approvers can approve or deny requests. Approvers can also revoke a previously approved request.
 > **NOTE:** In the future, approvers will be able to approve, deny, revoke and view all requests through the Office Admin portal.
