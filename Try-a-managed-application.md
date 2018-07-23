@@ -243,9 +243,9 @@ Execute the following commands in your shell to run the pipeline on a scheduled 
 You should see a response similar to the following.
 
 ```
-TriggerName : MarsEuclidTestTrigger
-ResourceGroupName : MarsEuclid1\_ResourceGroup
-DataFactoryName : MarsEuclid2DataFactory
+TriggerName : TestTrigger
+ResourceGroupName : Test\_ResourceGroup
+DataFactoryName : TestDataFactory
 Properties :
     Microsoft.Azure.Management.DataFactory.Models.ScheduleTrigger
 RuntimeState : Started
