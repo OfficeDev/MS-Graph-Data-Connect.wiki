@@ -77,7 +77,7 @@ To copy data from Office 365, set the type property of the dataset to Office365T
 |tableName|Name of the dataset to extract from Office 365.  The following datasets are currently supported: <ul><li>BasicDataSet_v0.Contact_v0</li><li>BasicDataSet_v0.Event_v0</li><li>BasicDataSet_v0.Message_v0</li><li>BasicDataSet_v0.SentItem_v0</li><li>BasicDataSet_v0.User_v0</li></ul>|Yes|
 |predicate|A predicate expression that can be used to filter the specific rows to extract from Office 365.  The predicate is supported on the following columns of Office 365 dataset:<ul><li>BasicDataSet_v0.Contact_v0<ul><li>CreatedDateTime</li><li>LastModifiedDateTime</li></ul><li>BasicDataSet_v0.Event_v0<ul><li>CreatedDateTime</li><li>LastModifiedDateTime</li></ul><li>BasicDataSet_v0.Message_v0<ul><li>CreatedDateTime</li><li>LastModifiedDateTime</li><li>ReceivedDateTime</li><li>SentDateTime</li></ul><li>BasicDataSet_v0.SentItem_v0<ul><li>CreatedDateTime</li><li>LastModifiedDateTime</li><li>ReceivedDateTime</li><li>SentDateTime</li></ul><li>BasicDataSet_v0.User_v0<ul><li>None</li></ul></li></ul>|No|
 
-The predicate expression is defined as two predicates joined by an AND operator. Some examples of predicates can be found in the [Capabilities](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#integration-with-privileged-access-management) section.
+The predicate expression is defined as two predicates joined by an AND operator. Some examples of predicates can be found in the [Capabilities](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#filters) section.
 
 ### Example:
     {
