@@ -3,7 +3,9 @@
 
 ## Introduction 
 
-Managed Access to Microsoft Graph in Microsoft Azure brings Office 365 data and Azure resources to independent software vendors (ISVs). This system enables both ISVs and enterprise developers to build intelligent applications with organization's most valuable data using best-in class development tools in Azure. Office 365 customers will gain innovative or industry-specific applications that enhance their productivity while keeping full control over their data. 
+Managed Access to Microsoft Graph in Microsoft Azure brings Office 365 data and Azure resources to independent software vendors (ISVs). This system enables both ISVs and enterprise developers to build intelligent applications with organization's most valuable data using best-in class development tools in Azure. Office 365 customers will gain innovative or industry-specific applications that enhance their productivity while keeping full control over their data.
+
+Managed Access to Microsoft Graph in Microsoft Azure brings Office 365 data and Azure resources to developers through a core data pipeline. This enables them to easily build intelligent applications with Microsoft's most valuable data and best development tools, all within the Microsoft secure cloud. Productivity is the one topic that all businesses are interested in improving, thus there is tremendous opportunity building and selling products to make knowledge workers more productive. 
 
 Please refer to the sidebar (on the right) for details on the how to [configure your environment](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) for Managed Access to Microsoft Graph in Microsoft Azure, key concepts, background information, and samples with step-by-step tutorial.
 
