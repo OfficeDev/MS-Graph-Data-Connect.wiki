@@ -6,15 +6,13 @@ _**UnauthorizedAccess**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|No OAuth identity or application to validate were found.|This error is surfaced when a valid OAuth identity is not passed to O365 via ADF. Please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us) to report this issue.|
-|DataSet 'GroupMessageTable' is not supported for tenant xx||
-|"DataSet ""GroupMessageTable"" is not supported for tenant ""TenanatID"""|This error comes when not MSIT tenant is trying to run the public group extraction pipeline. And if tenant is MSIT and teble is not supported|
+|No OAuth identity or application to validate were found.|This error is surfaced when a valid OAuth identity is not passed to Office 365 via ADF. Please [contact us](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us) to report this issue.|
 
 _**BadRequest**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|Office365LinkedService.ServicePrincipalTenantId should match Office365LinkedService. Office365TenantId.|"If this is a not a Marketplace application, please ensure that within the Office 365 Linked Service in your ARM template the following parameters are equal. * servicePrincipalTenantId *office365tenantId  If this is a Marketplace Application, please make sure that you have setup the application correctly as instructed [here](https://github.com/OfficeDev/EuclidSampleAppExternal/tree/master/ManagedApp)"|
+|Office365LinkedService.ServicePrincipalTenantId should match Office365LinkedService. Office365TenantId.|"If this is a not a Marketplace application, please ensure that within the Office 365 Linked Service in your ARM template the following parameters are equal. * servicePrincipalTenantId *office365tenantId  If this is a Marketplace Application, please make sure that you have setup the application correctly as instructed [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ManagedApp)"|
 |Failed to get a valid application from datavault because the installer identity or consumer name is empty|Failed because unable to find the identity of the installer or name of the consumer. Please ensure that these fields aren't empty.|
 |Failed to get a valid application from datavault because the privacy policy is empty|Failed because unable to find PrivacyPolicyLink for this managed application. Please ensure that this is correctly included in the ARM template.|
 |Failed because managed application kind is not supported|Only managed applications and service catalog applications are supported in having ManagedApplicationEnrollment. Please ensure if this is enrolled as a managed application then it is either a service catalog application or a market place application|
@@ -57,7 +55,7 @@ _**TenantLockboxDisabled**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|Tenant lockbox is not enabled for the tenant�|Follow the instructions below:  https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/Onboarding-Process.md#tenant-opt-in  https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/Onboarding-Process.md#enabling-tenant-lockbox|
+|Tenant lockbox is not enabled for the tenant�|Ensure you have completed the [onboarding steps](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) to enable Managed Access to Microsoft Graph in Microsoft Azure. |
 
 _**ExpandUserGroupFailure**_
 
