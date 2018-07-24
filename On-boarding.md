@@ -24,6 +24,8 @@ This gives users Just Enough Access (JEA) to perform the task at hand.
 
 Here are images of the user interface:
 
+> Note: The text for each page may not match the text you see in the admin portal as we are continually making improvements to the text.
+
 ![Services and Add-ins](https://github.com/OfficeDev/ManagedAccessMSGraph/blob/master/docs/images/adminSettingsUI_0.PNG)
 
 ![ManagedMsGraph](https://github.com/OfficeDev/ManagedAccessMSGraph/blob/master/docs/images/adminSettingsUI_1.PNG)
