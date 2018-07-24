@@ -12,10 +12,7 @@ Sample ARM templates are [here](https://github.com/OfficeDev/EuclidSampleAppExte
 
 ### I am running into `Tenant lockbox is not enabled for the tenant…`. How do I fix this?
 
-This is because your tenant has not opted in and enabled tenant lockbox. Please follow the instructions below:
-
-1. [Tenant Opt-in](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/Onboarding-Process.md#tenant-opt-in)
-2. [Enabling Tenant Lockbox](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/Onboarding-Process.md#enabling-tenant-lockbox)
+This is because your tenant has not opted in and enabled tenant lockbox. Please follow the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding)
 
 ### I am running into `... is not digitally signed. You cannot run this script on the current`
 
