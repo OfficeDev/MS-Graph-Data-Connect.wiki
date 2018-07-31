@@ -60,12 +60,12 @@ A filter or predicate expression that evaluates to True or False can be used to 
 
 Currently, predicate based filtering is supported on the following columns of Office365 datasets.
 
-| Dataset Name                | Columns that support filtering                                              |
-|-----------------------------|-----------------------------------------------------------------------------|
-| BasicDataSet_v0.Contact_v0  | CreatedDateTime<br>LastModifiedDateTime                                     |
-| BasicDataSet_v0.Event_v0    | CreatedDateTime<br>LastModifiedDateTime                                     |
-| BasicDataSet_v0.Message_v0  | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime |
-| BasicDataSet_v0.SentItem_v0 | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime |
+| Dataset Name                | Columns that support filtering                                              | Default Range|
+|-----------------------------|-----------------------------------------------------------------------------| ------- | 
+| BasicDataSet_v0.Contact_v0  | CreatedDateTime<br>LastModifiedDateTime                                     | `now - 30d < CreatedDateTime < now` |
+| BasicDataSet_v0.Event_v0    | CreatedDateTime<br>LastModifiedDateTime                                     | `now - 30d < CreatedDateTime < now` |
+| BasicDataSet_v0.Message_v0  | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | `now - 30d < ReceivedDateTime < now` |
+| BasicDataSet_v0.SentItem_v0 | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | `now - 30d < SentDateTime < now` |
 
 The predicate expression specified in the ARM template must follow these rules:
 - There should be a maximum of two predicates per expression, separated by AND, OR, && or || operator and each must evaluate to a boolean value
