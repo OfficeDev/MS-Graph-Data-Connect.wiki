@@ -10,6 +10,6 @@
 7. Under Managed, select Properties. The tenant ID that we need is the Directory ID.
 ![](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/images/onboard-tenantid.png)
 8. Send us the Subscription ID from step 5 and the Directory ID from step 7.
-9. The features will be enabled in 1-2 weeks and you will receive a communication from us about the same.
+9. The features will be enabled in a day or two and you will receive a communication from us about the same.
 10. **After** you receive a communication from us, you need to setup Managed Access. For security reasons, your copy activity won't have access to Office 365 data until *after* setting up Managed Access.
 ------
