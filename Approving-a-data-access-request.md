@@ -1,20 +1,24 @@
 Pipelines that extract data from Office365 into Azure must be approved by a member of a data access request approver group. 
-> **NOTE:** Data access requests can only be approved using the Exchange powershell module currently. In the future, approvals will also be possible through the Office Admin portal.
+> **NOTE:** Currently, data access requests can only be approved using the Exchange powershell module using multi-factor authentication. In the future, approvals will also be possible through the Office Admin portal.
 
-1. Open Microsoft Exchange Online PowerShell module
-2. Login with an account that's part of the approver group you created when you enabled Tenant Lockbox:
+1. Install the Exchange Online Powershell mode. See [here](https://docs.microsoft.com/en-us/powershell/exchange/exchange-online/connect-to-exchange-online-powershell/mfa-connect-to-exchange-online-powershell?view=exchange-ps#what-do-you-need-to-know-before-you-begin) for installation instructions.
+
+2. Connect to Exchange Online Powershell using multi-factor authentication. See [here](https://docs.microsoft.com/en-us/powershell/exchange/exchange-online/connect-to-exchange-online-powershell/mfa-connect-to-exchange-online-powershell?view=exchange-ps#what-do-you-need-to-know-before-you-begin) for instructions.
+    >**NOTE**: You do not need to enable Multi-Factor authentication for your Organization to use these steps while connecting to Exchange Online PowerShell. Connecting with MFA creates an OAuth token that is used by PAM for signing your requests.
+
+3. Login with an account that's part of the approver group you created when you enabled Tenant Lockbox:
 
    ```powershell
    Connect-EXOPSSession
    ```
 
-3. Find all pending requests
+4. Find all pending requests
 
    ```powershell
    Get-ElevatedAccessRequest | ?{$_.RequestStatus -eq 'Pending'}
    ```
 
-4. Take a closer look at the **context** field of the request you are interested in
+5. Take a closer look at the **context** field of the request you are interested in
    >**NOTE:** Context field has most of the interesting fields of the data access request
 
    ```powershell
@@ -41,7 +45,7 @@ Pipelines that extract data from Office365 into Azure must be approved by a memb
    Columns                      Subject:string, HasAttachments:bool, End:DateTime, Start:DateTime, ResponseStatus:string, Organizer:Object, Attendees:string, Importance:string, Sensitivity:...
    ```
 
-5. Approve/Deny the request
+6. Approve/Deny the request
 
    ```powershell
    Approve-ElevatedAccessRequest -RequestId $requestId -Comment "Yay!!"
