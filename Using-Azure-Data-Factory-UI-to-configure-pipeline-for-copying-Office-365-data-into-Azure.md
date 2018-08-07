@@ -68,6 +68,7 @@ https://datafactoryv2.azure.com....&feature.office365=true
 
 * After the linked service is created, you are back in the dataset settings. Next to File path, select Browse to choose the output folder where the Office 365 data will be extracted to.  Under “File Format Settings”, next to File Format, choose “JSON format”, and next to File Pattern, choose “Set of objects”.
 ![Sink settings](https://github.com/OfficeDev/ManagedAccessMSGraph/blob/master/docs/images/sink%20connection%20config.png)
+   > **NOTE:** Output folders per copy activity must be unique if there are multiple copy activities in one pipeline.
 
 Go to the tab with the pipeline, and in Sink Dataset, confirm that OutputBlobDataset is selected.
 
