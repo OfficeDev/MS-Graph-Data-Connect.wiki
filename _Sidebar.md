@@ -1,6 +1,6 @@
 #### Table of Contents
 1. [Getting Started](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding)
-2. [Run ADF pipelines to copy Office365 data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data)
+2. [Run ADF pipelines to copy Office 365 data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data)
     * [Prerequisites](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data#prerequisites)
     * [Linked Service Properties](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data#linked-service-properties)
     * [Data Set Properties](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data#dataset-properties)
