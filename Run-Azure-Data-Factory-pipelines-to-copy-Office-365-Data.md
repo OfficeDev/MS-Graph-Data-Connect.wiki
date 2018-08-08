@@ -6,7 +6,7 @@ For now, you can only copy data from Office 365 into [Azure Blob Storage](https:
 
 ## Important
     
-* A subset of Office 365 and Azure data regions are currently supported, refer to our [Data Regions] (https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#data-regions) for more information.
+* A subset of Office 365 and Azure data regions are currently supported, refer to our [Data Regions](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#data-regions) for more information.
 * The Azure subscription containing the data factory and the sink data store must be under the same Azure Active Directory (Azure AD) tenant as Office 365.
 * If you are loading Office 365 data into Azure Data Lake Storage Gen1 as destination, make sure you are using [service principal authentication](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-data-lake-store#using-service-principal-authentication) when defining the Linked Service to Azure Data Lake Storage Gen1 and not using [managed service identity authentication](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-data-lake-store#using-managed-service-identity-authentication).
 
