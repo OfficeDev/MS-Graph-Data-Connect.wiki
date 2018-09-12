@@ -8,12 +8,14 @@
 3. [Publish an Azure Managed Application to copy Office 365 data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Publish-an-Azure-Managed-Application-to-copy-Office-365-data)
     * [Service Catalog](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Publish-an-Azure-Managed-Application-to-copy-Office-365-data#create-a-service-catalog-application-to-copy-office-365-data)
 4. [Capabilities](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities)
-    * [Datasets](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#datasets)
     * [ADF Sinks](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#adf-sinks)
-    * [User Selection](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#user-selection)
-    * [Filters](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#filters)
+    * [Compliance Policies](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#policies)
     * [Data Regions](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#data-regions)
-    * [Integration with Privileged Access Management](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#integration-with-privileged-access-management)
+    * [Datasets](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#datasets)
+    * [Filters](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#filters)
+    * [User Selection](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#user-selection)
+    * [Integration with Privileged Access Management]
+(https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#integration-with-privileged-access-management)
 #### Quick Links
 * [Approve a data access request](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Approving-a-data-access-request)
 * [Manage ADF piplines](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Azure-Data-Factory-Quick-Links)
