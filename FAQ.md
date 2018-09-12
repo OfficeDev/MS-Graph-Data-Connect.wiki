@@ -28,6 +28,14 @@ Please run the following before in your Powershell window
 
 Triggers by default, are not kicked off during the ARM template deployment. Please run the trigger via the UI or Powershell. If you want to run triggers by default, on deployment, please reference the following
 
+### I kicked off a pipeline but only one of them completed, the rest seem to be stuck...?
+
+Pipelines, by definition, consist of a set of activities to copy Office 365 Data. Each activity generates its own Privileged Access Management (PAM) Request. Please make sure you approve requests for all activities for a given pipeline
+
+### My tenant admin approved a data access request, how long is this valid for?
+
+Requests approved by tenant admins are valid indefinitely for data access as long as the scope of the request remains the same. Any changes to the shape of the data will trigger a new PAM request flow.
+
 ### I am running into something else?
 
 Please follow the guidelines here to reach out to us [Contact Us](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/Contact-Us.md).
