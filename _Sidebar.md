@@ -14,8 +14,7 @@
     * [Datasets](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#datasets)
     * [Filters](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#filters)
     * [User Selection](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#user-selection)
-    * [Integration with Privileged Access Management]
-(https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#integration-with-privileged-access-management)
+    * [Integration with Privileged Access Management](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#integration-with-privileged-access-management)
 #### Quick Links
 * [Approve a data access request](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Approving-a-data-access-request)
 * [Manage ADF piplines](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Azure-Data-Factory-Quick-Links)
