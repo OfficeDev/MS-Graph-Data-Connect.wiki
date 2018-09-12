@@ -14,7 +14,7 @@ If you would like to see additional data sets supported, please [let us know](ht
 |BasicDataSet_v0.User_v0|This table contains user information (DisplayName, UserPrincipalName, etc). |
 
 ## ADF Sinks
-The following Sinks are supported for a copy activity with Office365 as the source:
+The following Sinks are supported for a copy activity with Office 365 as the source:
 - ADLS Gen1
 - Blob
 - ADLS Gen2
@@ -22,6 +22,11 @@ The following Sinks are supported for a copy activity with Office365 as the sour
 Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) for samples for each sink type.
 
 The output files will be of format Json lines. The output format is fixed and there is no support for modifying the format of the output currently.
+
+## Compliance Policies
+The following Azure policies are supported for an Azure Managed Application built using Office 365 data:
+- [ADLS Gen1 Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/enforce-datalakestore-encryption)
+
 
 ## User Selection
 
