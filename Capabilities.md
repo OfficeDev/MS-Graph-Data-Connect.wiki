@@ -26,7 +26,9 @@ The output files will be of format Json lines. The output format is fixed and th
 ## Compliance Policies
 The following Azure policies are supported for an Azure Managed Application built using Office 365 data:
 - [ADLS Gen1 Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/enforce-datalakestore-encryption)
-
+- [Blob Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/req-store-acct-enc)
+- [SQL Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/sql-database-encryption-audit)
+- [SQL Auditing Enabled Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/sql-server-audit)
 
 ## User Selection
 
