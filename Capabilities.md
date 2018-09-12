@@ -30,6 +30,8 @@ The following Azure policies are supported for an Azure Managed Application buil
 - [SQL Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/sql-database-encryption-audit)
 - [SQL Auditing Enabled Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/sql-server-audit)
 
+When you select any of the policies during Azure marketplace publishing, the policy compliance status will be checked and enforced for all installations of your application.  All selected policies that are compliant will be shown to the data approvers as part of the data request. Any policy compliance violation would cause the pipeline run to fail and stop the data movement.
+
 ## User Selection
 
 In the `SourceLinkedService`, you can specify a list of groups to reduce the scope of the pipeline from your company's tenant to only the members of the groups. To do so, add a new field `allowedGroups` under `typeProperties` and set this to a list of up to 10 groups' `Object Ids`. To see how to create a group, refer to [Create a group and add members in Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-groups-create-azure-portal).
@@ -65,9 +67,9 @@ Example of a `SourceLinkedService` with two groups:
 ```
 
 ## Filters
-A filter or predicate expression that evaluates to True or False can be used to filter out rows of data extracted from the Office365 dataset. 
+A filter or predicate expression that evaluates to True or False can be used to filter out rows of data extracted from the Office 365 dataset. 
 
-Currently, predicate based filtering is supported on the following columns of Office365 datasets.
+Currently, predicate based filtering is supported on the following columns of Office 365 datasets.
 
 | Dataset Name                | Columns that support filtering                                              | Default Range|
 |-----------------------------|-----------------------------------------------------------------------------| ------- | 
