@@ -1,6 +1,6 @@
 # Overview
 
-Azure Managed Applications enables you to offer your cloud solutions to internal and external customers. You define the infrastructure for the solution, and the terms for ongoing management of the solution. The billing for your solution is handled through Azure billing. For more information about Managed Applications go [here](https://docs.microsoft.com/en-us/azure/managed-applications/overview).
+Azure Managed Applications enables you to offer your cloud solutions to internal and external customers. You define the infrastructure for the solution and the terms for ongoing management of the solution. The billing for your solution is handled through Azure billing. For more information about Managed Applications go [here](https://docs.microsoft.com/en-us/azure/managed-applications/overview).
 
 ## Types of Managed Applications
 * **Service catalog**: The service catalog is an internal catalog of approved solutions for users in an organization. 
@@ -14,15 +14,15 @@ For more information, see [Create service catalog application](https://docs.micr
 
 The Azure Managed App on Office 365 can be broken down into 3 components:
 
-- Data Ingestion from Office 365 via Managed access to Microsoft Graph in Microsoft Azure
+- Data ingestion from Office 365 via Managed access to Microsoft Graph in Microsoft Azure
 - Data processing/analytics to produce intelligent data
 - UX to surface the intelligent data
 
-We will be covering here, a high-level overview of creating a managed application to copy Office 365 data and share a sample.
+This article contains a high-level overview of creating a managed application to copy Office 365 data and includes a sample.
 
 ## Recommended Reading
 
-We recommend you familiarize yourself with the following concepts before proceeding to the next section
+We recommend you familiarize yourself with the following concepts before proceeding to the next section:
 
 - [Azure Data Factory](https://docs.microsoft.com/en-us/azure/data-factory/)
 - [Azure Data Lake Analytics](https://docs.microsoft.com/en-us/azure/data-lake-analytics/)
@@ -44,11 +44,11 @@ In order to create a service catalog application, you need to perform the follow
 
 Please following the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data) to create a pipeline to move data from Office 365 into Azure. You should use the data factory to perform data processing to output intelligent data for consumption.
 
-Please save the ARM template created in this step. This will need to be used in the **mainTempate.json** for the service catalog deployment.
+Please save the ARM template created in this step. This will need to be used in the **mainTempate.json** file for the service catalog deployment.
 
 ### Step 2: Create a service catalog application
 
-Please follow the instructions [here](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app) with the following 
+Please follow the instructions [here](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app) with the following sections:
 
 #### Office 365 Data Pipeline
 
@@ -130,7 +130,7 @@ In your **mainTempate.json** this creates the destination Data Lake store in the
 
 The ARM template created in Step 1, only deploys the resource for the trigger definition. In order, to invoke the trigger on app installation you will need to add the following to the the **mainTempate.json** for the same named trigger. 
 
-> * Unless, you have a preset time as your trigger start time, a parameter in the **createUiDefinition.json** can be used to pass in a desired start time to run your pipeline
+> * Unless you have a preset time as your trigger start time, a parameter in the **createUiDefinition.json** can be used to pass in a desired start time to run your pipeline
 
 ```
     {
@@ -150,4 +150,4 @@ Please see, [Publish a service catalog application](https://docs.microsoft.com/e
 
 ### Sample
 
-For a more detailed example, that creates a managed application using Office 365 data to express, via a web application, the relationship strength between employees in an organization. Please look at the [WhoKnowsWho sample](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ManagedApp).
+For a more detailed example that creates a managed application using Office 365 data to express, via a web application, the relationship strength between employees in an organization, please look at the [WhoKnowsWho sample](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ManagedApp).
