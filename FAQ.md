@@ -10,7 +10,7 @@ More info [here](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/maste
 
 Sample ARM templates are [here](https://github.com/OfficeDev/EuclidSampleAppExternal/tree/master/ARMTemplates)
 
-### I am running into `Tenant lockbox is not enabled for the tenant…`. How do I fix this?
+### I am running into `Privileged Access Management is not enabled for the tenant…`. How do I fix this?
 
 This is because your tenant has not opted in and enabled tenant lockbox. Please follow the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding)
 
