@@ -71,7 +71,7 @@ A filter or predicate expression that evaluates to True or False can be used to 
 
 Currently, predicate based filtering is supported on the following columns of Office 365 datasets:
 
-| Dataset Name                | Columns that support filtering                                              | Default Range|
+| Dataset Name                | Columns that support filtering                                              | Default Range (undefined)|
 |-----------------------------|-----------------------------------------------------------------------------| ------- | 
 | BasicDataSet_v0.Contact_v0  | CreatedDateTime<br>LastModifiedDateTime                                     | `now - 30d < CreatedDateTime < now` |
 | BasicDataSet_v0.Event_v0    | CreatedDateTime<br>LastModifiedDateTime                                     | `now - 30d < CreatedDateTime < now` |
