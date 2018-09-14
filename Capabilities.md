@@ -3,25 +3,25 @@ This document outlines a variety of different capabilities that the platform cur
 ## Datasets 
 Managed Access to Microsoft Graph in Microsoft Azure supports the following data sets today. To view the schemas for each data set, create a new data set in ADF and use the Schema tab to view it. More detailed steps are found in the UX walk through at the bottom of [Run Azure Data Factory pipelines to copy Office 365 Data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data). 
 
-If you would like to see additional data sets supported, please [let us know](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us)
+If you would like to see additional data sets supported, please [let us know](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us).
 
 |Data set name|Description|
 |-------------|-----------|
-|BasicDataSet_v0.Contact_v0|This table contains contact information from each user's address book.|
-|BasicDataSet_v0.Event_v0|This table contains the events in each user's calendar.|
-|BasicDataSet_v0.Message_v0|This table contains the message in each user's mailbox.|
-|BasicDataSet_v0.SentItem_v0|This table contains the messages sent from each user's mailbox.|
+|BasicDataSet_v0.Contact_v0|This table contains contact information from each user's address book. This corresponds to [Outlook personal contacts](https://developer.microsoft.com/en-us/graph/docs/concepts/outlook-contacts-concept-overview)|
+|BasicDataSet_v0.Event_v0|This table contains the events in each user's calendar. This corresponds to events in the [Outlook calendar API](https://developer.microsoft.com/en-us/graph/docs/concepts/outlook-calendar-concept-overview)|
+|BasicDataSet_v0.Message_v0|This table contains the message in each user's mailbox. This corresponds to messages in the [Outlook mail API](https://developer.microsoft.com/en-us/graph/docs/concepts/outlook-mail-concept-overview)|
+|BasicDataSet_v0.SentItem_v0|This table contains the messages sent from each user's mailbox. This corresponds to messages in the [Outlook mail API](https://developer.microsoft.com/en-us/graph/docs/concepts/outlook-mail-concept-overview)|
 |BasicDataSet_v0.User_v0|This table contains user information (DisplayName, UserPrincipalName, etc). |
 
 ## ADF Sinks
 The following Sinks are supported for a copy activity with Office 365 as the source:
-- ADLS Gen1
-- Blob
-- ADLS Gen2
+- Azure Data Lake Storage Gen 1
+- Azure Storage Blob
+- Azure Data Lake Storage Gen 2
 
-Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) for samples for each sink type.
+Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) for samples of each sink type.
 
-The output files will be of format Json lines. The output format is fixed and there is no support for modifying the format of the output currently.
+The output files will be of format Json lines. The output format is fixed and there is no support for modifying the format of the output.
 
 ## Policies
 The following Azure policies are supported for an Azure Managed Application built using Office 365 data:
@@ -69,7 +69,7 @@ Example of a `SourceLinkedService` with two groups:
 ## Filters
 A filter or predicate expression that evaluates to True or False can be used to filter out rows of data extracted from the Office 365 dataset. 
 
-Currently, predicate based filtering is supported on the following columns of Office 365 datasets.
+Currently, predicate based filtering is supported on the following columns of Office 365 datasets:
 
 | Dataset Name                | Columns that support filtering                                              | Default Range|
 |-----------------------------|-----------------------------------------------------------------------------| ------- | 
@@ -168,29 +168,28 @@ In the `InputDataset`, you can add a `predicate` field under `typeProperties` of
 
 ## Data Regions
 Refer [here](https://docs.microsoft.com/en-us/azure/data-factory/concepts-integration-runtime#integration-runtime-location) to understand how ADF computes the data movement region.
-For extracting from Office365, ensure the data movement region determined above is in the same region where the Office365Tenant users' mailbox is located. Below is a mapping between the Office Region and the Azure Regions.
+For connecting to Office 365, ensure the data movement region determined above is in the same region where the **Office365Tenant** users' mailbox is located. Below is a mapping between the Office Region and the Azure Regions.
 
 | Office Region                    | Azure Region                                |
 |----------------------------------|---------------------------------------------|
-| **NAM**                          | EAST US 2                                   | 
-| **EUR**                          | West Europe                                 |
-| **APAC**                         | Southeast Asia                              |
+| **North America**                | EAST US 2                                   | 
+| **Europe**                       | West Europe                                 |
+| **Asia-Pacific**                 | Southeast Asia                              |
 
 ## Integration with Privileged Access Management
-Pipelines that extract data from Office365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) on how to set up the data access approver group. Approvals persist for 6 months. Pipelines will require approval the first time they run, and will not require approval thereafter for 6 months, unless details about the pipeline (such as the data table being accessed) are changed.
+Pipelines that copydata from Office365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) on how to set up the data access approver group. Approvals persist for 6 months. Pipelines will require approval the first time they run, and will not require approval thereafter for 6 months, unless details about the pipeline (such as the data table being accessed) are changed.
 
 Approval request emails will be sent to the each member of the approver group to notify them when new pipelines request access to extract Office data. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Approving-a-data-access-request) on how to approve requests. Approvers can approve or deny requests. Approvers can also revoke a previously approved request.
 > **NOTE:** In the future, approvers will be able to approve, deny, revoke and view all requests through the Office Admin portal.
 
-Every request will always include details about the data set and the users from whom data is being extracted.
+Every request will always include details about the data set and the users from whom data is being extracted:
 * `DataTable`: The data set being extracted (e.g Sent Items)
 * `Columns`: The list of columns being extracted from the data table (e.g Sent DateTime)
 * `AllowedGroups`: The group(s) of users against whom the pipeline is extracting data. If the list of groups is empty, then the pipeline is requesting access to data from ALL users in the tenant.
 * `OutputUri`: The output path in which the extracted data will be stored.
 
-There are also some fields in the request that will be available only in some cases.
+There are also some fields in the request that will be available only in some cases:
 * Application Name and the Marketplace URI (available only for Azure Marketplace Applications)
 * Links to the application's privacy policy and terms of service (available only if the application provides it)
-* The compliance policies that the application promises to enforce, such as data encryption at rest in the output storage location. (available only for Azure Marketplace Applications)
-
+* The compliance policies that the application enforces, such as data encryption at rest in the output storage location. (available only for Azure Marketplace Applications)
 
