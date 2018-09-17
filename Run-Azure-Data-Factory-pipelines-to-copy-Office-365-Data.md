@@ -141,6 +141,24 @@ For a full list of sections and properties available for defining activities, se
             }
         ]
 
+## Trigger Activation
+
+As seen in the blow samples, the created ARM template only deploys the resource for the trigger definition. In order, to invoke the trigger on app installation you will need to add the following to the ARM template for the same named trigger. 
+
+> * Unless you have a preset time as your trigger start time, a parameter in the **createUiDefinition.json** can be used to pass in a desired start time to run your pipeline
+
+```
+    {
+      "type": "Microsoft.DataFactory/factories/triggers/status",
+      "name": "[concat(variables('dataFactoryName'), '/', variables('triggerName'), '/start')]",
+      "apiVersion": "2017-09-01-preview",
+      "dependsOn": [
+        "[concat('Microsoft.DataFactory/factories/', variables('dataFactoryName'), '/triggers/', variables('triggerName'))]"
+      ],
+      "properties": {}
+    },
+```
+
 ## Samples
 
 Listed below are samples that should enable you to bootstrap into successfully copying data from Office 365.
