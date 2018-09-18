@@ -12,7 +12,7 @@ Sample ARM templates are [here](https://github.com/OfficeDev/EuclidSampleAppExte
 
 ### I am running into `Privileged Access Management is not enabled for the tenant…`. How do I fix this?
 
-This is because your tenant has not opted in and enabled tenant lockbox. Please follow the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding)
+This is because your tenant has not opted in and enabled the Privileged Access Management feature. Please follow the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding)
 
 ### I am running into `Invalid autnN type ...`
 Please make sure you are connecting to Exchange Online Powershell using multi-factor authentication. Please follow the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Approving-a-data-access-request).
