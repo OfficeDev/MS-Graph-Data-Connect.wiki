@@ -209,12 +209,12 @@ There are also some fields in the request that will be available only in some ca
 Approval requests are based on the Azure Data Factory, Pipeline and Copy Activity names. Every copy activity run will 
 verify that the Office365 admin has approved the copy activity's request to access Office data, and will validate the important parameters of the copy activity run against the parameters of the approval.
 
-Under certain conditions, a new approval request will automatically be triggered. The Office365 admin will have to approve the new request before the copy activity can access Office365 data.
+Under certain conditions, a new approval request will automatically be triggered. A Office365 Data Access approver will have to approve the new request before the copy activity can access Office365 data.
 * If the data factory, pipeline or copy activity names change, then a new approval request will be triggered.
 * If the parameters of the copy activity run changes, then a new approval request will be triggered.  
   For example: A new approval will be required if the data table or set of columns that the copy activity is accessing changes.
 * Copy activities will have to be approved once every 6 months. If the original approval was approved 6 months ago, then a new approval request will be triggered.
 
-If the Office365 admin has denied an approval request or revoked a previously approved request, then the copy activity will fail continually. You should work with the Office admin to understand the reason for the denial or revocation and fix the parameters of the copy activity accordingly. A new copy activity will have to deployed, or the name of the existing copy activity will have to be changed in order to trigger a new approval request for the Office admin to approve.
+If an Office365 Data Access approver has denied an approval request or revoked a previously approved request, then the copy activity will fail continually. You should work with the approver to understand the reason for the denial or revocation and fix the parameters of the copy activity accordingly. A new copy activity will have to deployed, or the name of the existing copy activity will have to be changed in order to trigger a new approval request for approval.
 
-An approval request will expire in 24 hours unless the Office365 admin acts on the request. A new approval request will be submitted once every 24 hours for the admin to approve. If you see your copy activity waiting for approval (in the Consent Pending stage), then work with your Office admin to approve your request.
+An approval request will expire in 24 hours unless a Office365 data access approver acts on the request. A new request will be submitted once every 24 hours for approval. If you see your copy activity waiting for approval (in the Consent Pending stage), then work with Office365 data access approvers to get your request approved.
