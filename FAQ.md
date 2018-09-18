@@ -34,7 +34,7 @@ Pipelines, by definition, consist of a set of activities to copy Office 365 Data
 
 ### My tenant admin approved a data access request, how long is this valid for?
 
-Requests approved by tenant admins are valid indefinitely for data access as long as the scope of the request remains the same. Any changes to the shape of the data will trigger a new PAM request flow.
+Requests approved by tenant admins are valid for 6 months for data access as long as the scope of the request remains the same. After 6 months, a new request will be triggered automatically for approval. Any changes to the shape of the data will also trigger a new PAM request flow.
 
 ### I am running into something else?
 
