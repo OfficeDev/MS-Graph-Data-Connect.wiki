@@ -37,19 +37,19 @@ _**TenantLockboxConsentDenied**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|The tenant admin rejected the consent request with Id: [GUID]. ApproverComment:[Comment].|1. Reach out to the tenant admin to get him/her to approve the consent 2. Resubmit a new pipeline to trigger a new tenant-consent|
+|A Office365 data access approver rejected the consent request with Id: [GUID]. ApproverComment:[Comment].|1. Reach out to the Office365 admin or members of the data access approver group to get him/her to approve the consent.<br>2. Resubmit a new pipeline to trigger a new PAM flow.<br> See [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#approval-behavior) to understand the nuances of Managed Access to MSGraph's integration with Privileged Access Management|
 
 _**TenantLockboxConsentExpired**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|The tenant consent request expired before it was approved. RequestId [GUID]| 1. Reach out to the tenant admin to get him/her to approve the consent within 24 hours 2. Resubmit a new pipeline to trigger a new tenant-consent |
+|The tenant consent request expired before it was approved. RequestId [GUID]| 1.  Reach out to the Office365 admin or members of the data access approver group to get him/her to approve the consent. A new PAM flow will automatically be triggered every 24 hours per copy activity. <br> See [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#approval-behavior) to understand the nuances of Managed Access to MSGraph's integration with Privileged Access Management|
 
 _**TenantLockboxConsentRevoked**_
 
 | Error Message | Instructions | 
 |---------------|--------------|
-|The tenant admin rejected the consent request with Id: [GUID]. ApproverComment:[Comment].|1. The consent was revoked after it was approved. 2. Reach out to the tenant admin to know why 3. Resubmit a new pipeline to trigger a new tenant-consent|
+|A member of the Office365 data access approver group rejected the approval request with Id: [GUID]. ApproverComment:[Comment].|1. The approval was revoked after it was approved. <br> 2. Reach out to the data access approver group to know why. <br> 3. Resubmit a new pipeline to trigger a new PAM flow. <br> See [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Capabilities#approval-behavior) to understand the nuances of Managed Access to MSGraph's integration with Privileged Access Management|
 
 _**TenantLockboxDisabled**_
 
