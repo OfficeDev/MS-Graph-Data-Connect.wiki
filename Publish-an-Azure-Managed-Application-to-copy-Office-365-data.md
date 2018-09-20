@@ -54,25 +54,6 @@ Please follow the instructions [here](https://docs.microsoft.com/en-us/azure/man
 
 Please put the referenced ARM template in [Step 1]() in **mainTempate.json**
 
-#### Office 365 Data Plan
-
-In your **mainTempate.json** this resource enables compliance monitoring for your app and is **mandatory** for managed apps. 
-
-```
-    {
-      "type": "Microsoft.DataExchange/plans",
-      "name": "[variables('o365dataPlanName')]",
-      "apiVersion": "2018-03-01-preview",
-      "location": "[resourceGroup().location]",
-      "properties": {
-        "source": "[variables('o365dataPlanSourceName')]",
-        "managedApplicationEnrollment": {
-          "complianceMonitoring": "Enabled"
-        }
-      }
-    },
-```
-
 #### Office 365 Destination ADLS Account
 
 In your **mainTempate.json** this creates the destination Data Lake store in the customer's subscription used in the ADF pipeline for the data output. The account also creates `diagnosticSettings` with `AuditStorageAccount` as the store to collect `audit` and `requests` logs.
