@@ -16,7 +16,7 @@
     * [User Selection](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#user-selection)
     * [Integration with Privileged Access Management](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#integration-with-privileged-access-management)
 #### Quick Links
-* [Approve a data access request](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-a-data-access-request)
+* [Approve data access requests](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests)
 * [Manage ADF piplines](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Azure-Data-Factory-Quick-Links)
 
 #### Help
