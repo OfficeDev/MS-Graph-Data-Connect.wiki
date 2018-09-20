@@ -1,6 +1,6 @@
-Please send any question/feedback to [MSGraphDataConnect@service.microsoft.com](mailto:MSGraphDataConnect@service.microsoft.com).
+Before reaching out to us, review the [FAQ](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/FAQ), our [Troubleshooting topic](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Troubleshooting), and our [GitHub issues page](https://github.com/OfficeDev/MS-Graph-Data-Connect/issues) for an answer. If you require additional assistance, please reach out to [MSGraphDataConnect@service.microsoft.com](mailto:MSGraphDataConnect@service.microsoft.com).
 
-Follow the guidelines below to provide us info for some of the common scenarios.
+Use the guidelines below when reaching out with some common questions.
 
 ## Deployment Failures
 
