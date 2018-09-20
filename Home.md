@@ -1,9 +1,12 @@
-## Managed Access to Microsoft Graph in Microsoft Azure
+## Microsoft Graph Data Connect
 #### Using Office 365 data with Azure analytics to build intelligent applications 
 
 ## Introduction 
 
-Managed Access to Microsoft Graph in Microsoft Azure brings Office 365 data and Azure resources to software developers. This system enables both Independent Software Vendors (ISVs) and enterprise developers to build intelligent applications with organizations' most valuable data using best-in class development tools in Azure. Office 365 customers will gain innovative or industry-specific applications that enhance their productivity while keeping full control over their data.
+Microsoft Graph Data Connect brings Office 365 data and Azure resources to software developers. This system enables both Independent Software Vendors (ISVs) and enterprise developers to build intelligent applications with organizations' most valuable data using best-in class development tools in Azure. Office 365 customers will gain innovative or industry-specific applications that enhance their productivity while keeping full control over their data.
+
+
+This wiki contains important information to help you get started using Data Connect. Reference the side bar for important content and our documentation on the Microsoft Graph site for more overview information.
 
 ## Value
 
