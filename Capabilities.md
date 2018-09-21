@@ -85,6 +85,7 @@ Currently, predicate based filtering is supported on the following columns of Of
 | BasicDataSet_v0.SentItem_v0 | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | `now - 30d < SentDateTime < now` |
 
 If no predicate is specified, by default the last 30 days of data is fetched.
+
 The predicate expression specified in the ARM template must follow these rules:
 - There should be a maximum of two predicates per expression, separated by AND, OR, && or || operator and each must evaluate to a boolean value
 - Each predicate should be in the format `<Filterable column of table> <Predicate operator> <Datetime value>`
