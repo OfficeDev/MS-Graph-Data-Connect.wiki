@@ -13,7 +13,6 @@ For now, you can only copy data from Office 365 into [Azure Blob Storage](https:
 
 ## Prerequisites
 To copy data from Office 365 into Azure, you need to complete the following prerequisite steps:
-* Complete the onboarding steps described [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding).
 * Create and configure an Azure AD web application in Azure Active Directory.  For instructions, see [Create an Azure AD application](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal#create-an-azure-active-directory-application).
    > **NOTE:** While creating credentials set the expiry to "Never Expire". Otherwise all installed instances of your azure marketplace application will fail once the credentials expire.
 
