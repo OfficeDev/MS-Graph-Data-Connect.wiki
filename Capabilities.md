@@ -38,7 +38,9 @@ When you select any of the policies during Azure marketplace publishing, the pol
 
 ## User Selection
 
-In the `SourceLinkedService`, you can specify a list of groups to reduce the scope of the pipeline from your company's tenant to only the members of the groups. To do so, add a new field `allowedGroups` under `typeProperties` and set this to a list of up to 10 groups' `Object Ids`. To see how to create a group, refer to [Create a group and add members in Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-groups-create-azure-portal).
+In the `SourceLinkedService`, you can specify a list of groups to reduce the scope of the pipeline from your entire organization to only the members of the groups. To do so, add a new field `allowedGroups` under `typeProperties` and set this to a list of up to 10 groups' `Object Ids`. To see how to create a group, refer to [Create a group and add members in Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-groups-create-azure-portal).
+
+If no groups are specified by default data will be extracted for the entire organization.
 
 Example of a `SourceLinkedService` with two groups:
 ```
@@ -82,6 +84,7 @@ Currently, predicate based filtering is supported on the following columns of Of
 | BasicDataSet_v0.Message_v0  | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | `now - 30d < ReceivedDateTime < now` |
 | BasicDataSet_v0.SentItem_v0 | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | `now - 30d < SentDateTime < now` |
 
+If no predicate is specified, by default the last 30 days of data is fetched.
 The predicate expression specified in the ARM template must follow these rules:
 - There should be a maximum of two predicates per expression, separated by AND, OR, && or || operator and each must evaluate to a boolean value
 - Each predicate should be in the format `<Filterable column of table> <Predicate operator> <Datetime value>`
