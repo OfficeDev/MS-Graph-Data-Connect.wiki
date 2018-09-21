@@ -221,7 +221,7 @@ Under certain conditions, a new approval request will automatically be triggered
 * If the data factory, pipeline or copy activity names change, then a new approval request will be triggered.
 * If the parameters of the copy activity run changes, then a new approval request will be triggered.  
   For example: A new approval will be required if the data table or set of columns that the copy activity is accessing changes.
-* Copy activities will have to be approved once every 6 months. If the original approval was approved 6 months ago, then a new approval request will be triggered.
+* Copy activities will have to be approved once every 6 months. If the original approval was approved 6 months ago, then a new approval request will automatically be triggered.
 
 If an Office365 Data Access approver has denied an approval request or revoked a previously approved request, then the copy activity will fail continually. You should work with the approver to understand the reason for the denial or revocation and fix the parameters of the copy activity accordingly. A new copy activity will have to deployed, or the name of the existing copy activity will have to be changed in order to trigger a new approval request for approval.
 
