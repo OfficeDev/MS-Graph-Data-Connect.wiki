@@ -1,21 +1,21 @@
-Please use this as a general guide for answers to frequently asked questions. We aim to keep this up-to-date, however, if we cannot answer your question here, then please follow the guidelines here to reach out to us [contact Us](https://github.com/OfficeDev/EuclidSampleAppExternal/wiki/Contact-Us).
+Please use this as a general guide for answers to frequently asked questions. We aim to keep this up-to-date, however, if we cannot answer your question here, then please follow the guidelines here to reach out to us [contact us](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Contact-Us).
 
-### What is Managed Access For Microsoft Graph?
+### What is Microsoft Graph Data Connect?
 
-Managed Access For Microsoft Graph brings Office 365 data and Azure resources to developers through a core data pipeline. This enables them to easily build intelligent applications with Microsoft's most valuable data and best development tools, all within the Microsoft secure cloud.
+Microsoft Graph Data Connect brings Office 365 data and Azure resources to developers through a core data pipeline. This enables them to easily build intelligent applications with Microsoft's most valuable data and best development tools, all within the Microsoft secure cloud.
 
-More info [here](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/Intro-to-Euclid.md)
+More info [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Intro-to-Euclid.md)
 
 ### Where do I find sample ARM templates?
 
-Sample ARM templates are [here](https://github.com/OfficeDev/EuclidSampleAppExternal/tree/master/ARMTemplates)
+Sample ARM templates are [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/tree/master/ARMTemplates)
 
 ### I am running into `Privileged Access Management is not enabled for the tenant…`. How do I fix this?
 
-This is because your tenant has not opted in and enabled the Privileged Access Management feature. Please follow the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding)
+This is because your tenant has not opted in and enabled the Privileged Access Management feature. Please follow the instructions [here]()
 
 ### I am running into `Invalid autnN type ...`
-Please make sure you are connecting to Exchange Online Powershell using multi-factor authentication. Please follow the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Approving-a-data-access-request).
+Please make sure you are connecting to Exchange Online Powershell using multi-factor authentication. Please follow the instructions [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-a-data-access-request).
 You do not need to enable multi-factor authentication for your Office 365 organization in order to do this. Connecting with multi-factor authentication creates an OAuth token that is used by Privileged Access Management for signing your requests.
 
 ### I am running into `... is not digitally signed. You cannot run this script on the current`
@@ -38,4 +38,4 @@ Requests approved by Office data request approvers are valid for 6 months for da
 
 ### I am running into something else?
 
-Please follow the guidelines here to reach out to us [Contact Us](https://github.com/OfficeDev/EuclidSampleAppExternal/blob/master/docs/Contact-Us.md).
+Please follow the guidelines here to reach out to us [Contact Us](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Contact-Us.md).
