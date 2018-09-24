@@ -1,4 +1,4 @@
-Before reaching out to us, review the [FAQ](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/FAQ), our [Troubleshooting topic](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Troubleshooting), and our [GitHub issues page](https://github.com/OfficeDev/MS-Graph-Data-Connect/issues) for an answer. If you require additional assistance, please reach out to [dataconnect@.microsoft.com](mailto:dataconnect@microsoft.com).
+Before reaching out to us, review the [FAQ](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/FAQ), our [Troubleshooting topic](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Troubleshooting), and our [GitHub issues page](https://github.com/OfficeDev/MS-Graph-Data-Connect/issues) for an answer. If you require additional assistance, please reach out to [dataconnect@microsoft.com](mailto:dataconnect@microsoft.com).
 
 Use the guidelines below when reaching out with some common questions.
 
