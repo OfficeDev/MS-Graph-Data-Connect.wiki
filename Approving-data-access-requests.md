@@ -1,4 +1,4 @@
-Pipelines that extract data from Office365 into Azure must be approved by a member of a data access request approver group. 
+Pipelines that extract data from Office 365 into Azure must be approved by a member of a data access request approver group. 
 
 ## Prerequisities
 
