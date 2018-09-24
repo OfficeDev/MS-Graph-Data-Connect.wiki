@@ -6,7 +6,7 @@
 Microsoft Graph Data Connect brings Office 365 data and Azure resources to software developers. This system enables both Independent Software Vendors (ISVs) and enterprise developers to build intelligent applications with organizations' most valuable data using best-in class development tools in Azure. Office 365 customers will gain innovative or industry-specific applications that enhance their productivity while keeping full control over their data.
 
 
-This wiki contains important information to help you get started using Data Connect. Reference the side bar for important content and our documentation on the Microsoft Graph site for more overview information.
+This wiki contains important information to help you get started using Data Connect. Reference the side bar for important content and our [documentation](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-overview) on the Microsoft Graph site for more overview information.
 
 ## Providing feedback 
 We welcome contributions by submitting bug reports, suggesting new features, commenting on new ideas, or even by submitting pull requests.
