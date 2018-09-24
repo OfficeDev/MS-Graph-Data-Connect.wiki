@@ -14,7 +14,7 @@ For more information, see [Create service catalog application](https://docs.micr
 
 The Azure Managed App on Office 365 can be broken down into 3 components:
 
-- Data ingestion from Office 365 via Microsoft Graph Data Connect
+- Data ingestion from Office 365 via Microsoft Graph data connect
 - Data processing/analytics to produce intelligent data
 - UX to surface the intelligent data
 
