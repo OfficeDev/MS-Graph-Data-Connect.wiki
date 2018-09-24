@@ -1,0 +1,1 @@
+Visit the [getting started](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-get-started) section on the Microsoft Graph site for more information on how to enable Microsoft Graph Data Connect in your environment. 
