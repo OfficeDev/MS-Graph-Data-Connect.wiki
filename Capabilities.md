@@ -1,9 +1,9 @@
 This document outlines a variety of different capabilities that the platform currently supports. 
 
 ## Datasets 
-Managed Access to Microsoft Graph in Microsoft Azure supports the following data sets today. To view the schemas for each data set, create a new data set in ADF and use the Schema tab to view it. More detailed steps are found in the UX walk through at the bottom of [Run Azure Data Factory pipelines to copy Office 365 Data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data). 
+Microsoft Graph Data Connect supports the following data sets today. To view the schemas for each data set, create a new data set in ADF and use the Schema tab to view it. More detailed steps are found in the UX walk through at the bottom of [Run Azure Data Factory pipelines to copy Office 365 Data](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365). 
 
-If you would like to see additional data sets supported, please [let us know](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us).
+If you would like to see additional data sets supported, please [let us know](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Contact-Us).
 
 |Data set name|Description|
 |-------------|-----------|
