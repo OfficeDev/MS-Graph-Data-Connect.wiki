@@ -22,9 +22,9 @@ As seen in the blow samples, the created ARM template only deploys the resource 
 
 Listed below are samples that should enable you to bootstrap into successfully copying data from Office 365.
 
-1. [Create a pipeline via the ADF UX](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Using-Azure-Data-Factory-UI-to-configure-pipeline-for-copying-Office-365-data-into-Azure)
+1. [Create a pipeline via the ADF UX](https://docs.microsoft.com/en-us/azure/data-factory/load-office-365-data)
 
-2. [Create a pipeline with ARM template and deploy with Powershell](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) : The following include samples to do the following and more! 
+2. [Create a pipeline with ARM template and deploy with Powershell](https://github.com/OfficeDev/MS-Graph-Data-Connect/tree/master/ARMTemplates) : The following include samples to do the following and more! 
    * Hello World Sample
    * Incremental sync using
        * SQL watermark table
@@ -34,5 +34,5 @@ Listed below are samples that should enable you to bootstrap into successfully c
        * ADLS Gen 1
        * ADLS Gen 2
 
-If you have requests for other samples or would like to contribute, please reach out to us [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Contact-Us)
+If you have requests for other samples or would like to contribute, please reach out to us [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Contact-Us)
       
