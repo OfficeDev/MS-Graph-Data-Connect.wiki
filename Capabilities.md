@@ -1,7 +1,7 @@
 This document outlines a variety of different capabilities that the platform currently supports. 
 
 ## Datasets 
-Microsoft Graph Data Connect supports the following data sets today. To view the schemas for each data set, create a new data set in ADF and use the Schema tab to view it. More detailed steps are found in the UX walk through at the bottom of [Run Azure Data Factory pipelines to copy Office 365 Data](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365). 
+Microsoft Graph data connect supports the following data sets today. To view the schemas for each data set, create a new data set in ADF and use the Schema tab to view it. More detailed steps are found in the UX walk through at the bottom of [Run Azure Data Factory pipelines to copy Office 365 Data](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365). 
 
 If you would like to see additional data sets supported, please [let us know](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Contact-Us).
 
@@ -194,9 +194,9 @@ For connecting to Office 365, ensure the data movement region determined above i
 
 ## Integration with Privileged Access Management
 ### Overview
-Pipelines that copy data from Office365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-get-started) on how to set up the data access approver group. Approvals persist for 6 months, and one approval is needed per copy activity in the pipeline. 
+Pipelines that copy data from Office 365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-get-started) on how to set up the data access approver group. Approvals persist for 6 months, and one approval is needed per copy activity in the pipeline. 
 
-Approval request emails will be sent to the each member of the approver group to notify them when copy activities request access to extract Office365 data. Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-a-data-access-request) on how to approve requests. Approvers can approve or deny these requests, or revoke a previously approved request.
+Approval request emails will be sent to the each member of the approver group to notify them when copy activities request access to extract Office 365 data. Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-a-data-access-request) on how to approve requests. Approvers can approve or deny these requests, or revoke a previously approved request.
 > **NOTE:** In the future, approvers will be able to approve, deny, revoke and view all requests through the Office Admin portal.
 
 Every request will always include details about the data set and the users from whom data is being extracted:
@@ -212,14 +212,14 @@ There are also some fields in the request that will be available only in some ca
 
 ### Approval Behavior
 Approval requests are based on the Azure Data Factory, Pipeline and Copy Activity names. Every copy activity run will 
-verify that the Office365 admin has approved the copy activity's request to access Office data, and will validate the important parameters of the copy activity run against the parameters of the approval.
+verify that the Office 365 admin has approved the copy activity's request to access Office data, and will validate the important parameters of the copy activity run against the parameters of the approval.
 
-Under certain conditions, a new approval request will automatically be triggered. A Office365 Data Access approver will have to approve the new request before the copy activity can access Office365 data.
+Under certain conditions, a new approval request will automatically be triggered. A Office 365 Data Access approver will have to approve the new request before the copy activity can access Office 365 data.
 * If the data factory, pipeline or copy activity names change, then a new approval request will be triggered.
 * If the parameters of the copy activity run changes, then a new approval request will be triggered.  
   For example: A new approval will be required if the data table or set of columns that the copy activity is accessing changes.
 * Copy activities will have to be approved once every 6 months. If the original approval was approved 6 months ago, then a new approval request will automatically be triggered.
 
-If an Office365 Data Access approver has denied an approval request or revoked a previously approved request, then the copy activity will fail continually. You should work with the approver to understand the reason for the denial or revocation and fix the parameters of the copy activity accordingly. A new copy activity will have to deployed, or the name of the existing copy activity will have to be changed in order to trigger a new approval request for approval.
+If an Office 365 Data Access approver has denied an approval request or revoked a previously approved request, then the copy activity will fail continually. You should work with the approver to understand the reason for the denial or revocation and fix the parameters of the copy activity accordingly. A new copy activity will have to deployed, or the name of the existing copy activity will have to be changed in order to trigger a new approval request for approval.
 
-An approval request will expire in 24 hours unless a Office365 data access approver acts on the request. A new request will be submitted once every 24 hours for approval. If you see your copy activity waiting for approval (in the Consent Pending stage), then work with Office365 data access approvers to get your request approved.
+An approval request will expire in 24 hours unless a Office 365 data access approver acts on the request. A new request will be submitted once every 24 hours for approval. If you see your copy activity waiting for approval (in the Consent Pending stage), then work with Office 365 data access approvers to get your request approved.
