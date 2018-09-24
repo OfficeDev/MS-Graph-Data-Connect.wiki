@@ -27,7 +27,7 @@ We recommend you familiarize yourself with the following concepts before proceed
 - [Azure Data Factory](https://docs.microsoft.com/en-us/azure/data-factory/)
 - [Azure Data Lake Analytics](https://docs.microsoft.com/en-us/azure/data-lake-analytics/)
 - [Azure Managed App](https://docs.microsoft.com/en-us/azure/managed-applications/)
-- [Running an Azure Data Factory Pipeline to copy Office 365 Data](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-blob-storage#service-principal-authentication)
+- [Running an Azure Data Factory Pipeline to copy Office 365 Data](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365)
 
 ## Create a Service Catalog Application to Copy Office 365 data
 
@@ -42,7 +42,7 @@ In order to create a service catalog application, you need to perform the follow
 
 ### Step 1: Create a data factory with a pipeline to copy Office 365 data
 
-Please following the instructions [here](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-blob-storage#service-principal-authentication) to create a pipeline to move data from Office 365 into Azure. You should use the data factory to perform data processing to output intelligent data for consumption.
+Please following the instructions [here](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365) to create a pipeline to move data from Office 365 into Azure. You should use the data factory to perform data processing to output intelligent data for consumption.
 
 Please save the ARM template created in this step. This will need to be used in the **mainTempate.json** file for the service catalog deployment.
 
