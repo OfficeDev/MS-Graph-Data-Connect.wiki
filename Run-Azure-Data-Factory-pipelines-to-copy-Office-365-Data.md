@@ -1,4 +1,4 @@
-Azure Data Factory allows you to bring the rich organizational data in your Office 365 tenant into Azure in a scalable way and build analytics applications and extract insights based on these valuable data assets. Visit the Azure Data Factory documentation on the [Office 365 Connector](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365) for more information on the connector itself and the [tutorial](https://docs.microsoft.com/en-us/azure/data-factory/load-office-365-data) for a walkthrough on how to create your first ADF pipeline with Office 365 data. 
+Azure Data Factory allows you to bring the rich organizational data in your Office 365 tenant into Azure in a scalable way and build analytics applications and extract insights based on these valuable data assets. Visit the Azure Data Factory documentation on the [Office 365 Connector](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365) for more information on the connector. 
 
 ## Trigger Activation
 
