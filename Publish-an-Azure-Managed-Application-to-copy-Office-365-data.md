@@ -14,7 +14,7 @@ For more information, see [Create service catalog application](https://docs.micr
 
 The Azure Managed App on Office 365 can be broken down into 3 components:
 
-- Data ingestion from Office 365 via Managed access to Microsoft Graph in Microsoft Azure
+- Data ingestion from Office 365 via Microsoft Graph Data Connect
 - Data processing/analytics to produce intelligent data
 - UX to surface the intelligent data
 
@@ -27,7 +27,7 @@ We recommend you familiarize yourself with the following concepts before proceed
 - [Azure Data Factory](https://docs.microsoft.com/en-us/azure/data-factory/)
 - [Azure Data Lake Analytics](https://docs.microsoft.com/en-us/azure/data-lake-analytics/)
 - [Azure Managed App](https://docs.microsoft.com/en-us/azure/managed-applications/)
-- [Running an Azure Data Factory Pipeline to copy Office 365 Data](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data)
+- [Running an Azure Data Factory Pipeline to copy Office 365 Data](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-blob-storage#service-principal-authentication)
 
 ## Create a Service Catalog Application to Copy Office 365 data
 
@@ -42,7 +42,7 @@ In order to create a service catalog application, you need to perform the follow
 
 ### Step 1: Create a data factory with a pipeline to copy Office 365 data
 
-Please following the instructions [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data) to create a pipeline to move data from Office 365 into Azure. You should use the data factory to perform data processing to output intelligent data for consumption.
+Please following the instructions [here](https://docs.microsoft.com/en-us/azure/data-factory/connector-azure-blob-storage#service-principal-authentication) to create a pipeline to move data from Office 365 into Azure. You should use the data factory to perform data processing to output intelligent data for consumption.
 
 Please save the ARM template created in this step. This will need to be used in the **mainTempate.json** file for the service catalog deployment.
 
@@ -52,7 +52,7 @@ Please follow the instructions [here](https://docs.microsoft.com/en-us/azure/man
 
 #### Office 365 Data Pipeline
 
-Please put the referenced ARM template in [Step 1]() in **mainTempate.json**
+Please put the referenced ARM template in Step 1 in **mainTempate.json**
 
 #### Office 365 Destination ADLS Account
 
@@ -131,4 +131,4 @@ Please see, [Publish a service catalog application](https://docs.microsoft.com/e
 
 ### Sample
 
-For a more detailed example that creates a managed application using Office 365 data to express, via a web application, the relationship strength between employees in an organization, please look at the [WhoKnowsWho sample](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ManagedApp).
+For a more detailed example that creates a managed application using Office 365 data to express, via a web application, the relationship strength between employees in an organization, please look at the [WhoKnowsWho sample](https://github.com/OfficeDev/MS-Graph-Data-Connect/tree/master/ManagedApp).
