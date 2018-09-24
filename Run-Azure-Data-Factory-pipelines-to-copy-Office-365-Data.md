@@ -1,4 +1,7 @@
-Azure Data Factory allows you to bring the rich organizational data in your Office 365 tenant into Azure in a scalable way and build analytics applications and extract insights based on these valuable data assets.  Integration with Privileged Access Management provides secured access control for the valuable curated data in Office 365.  For more information on Managed Access to Microsoft Graph in Microsoft Azure, please refer to this link.
+Azure Data Factory allows you to bring the rich organizational data in your Office 365 tenant into Azure in a scalable way and build analytics applications and extract insights based on these valuable data assets. Visit the Azure Data Factory documentation on the [Office 365 Connector](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365) for more information on the connector itself and the [tutorial](https://docs.microsoft.com/en-us/azure/data-factory/load-office-365-data) for a walkthrough on how to create your first ADF pipeline with Office 365 data. 
+
+
+and the Integration with Privileged Access Management provides secured access control for the valuable curated data in Office 365.  For more information on Managed Access to Microsoft Graph in Microsoft Azure, please refer to this link.
 
 This article outlines how to use the Copy Activity in Azure Data Factory to copy data from Office 365 into Azure.  It builds on the [copy activity overview article](https://docs.microsoft.com/en-us/azure/data-factory/copy-activity-overview) that presents a general overview of copy activity.
 
