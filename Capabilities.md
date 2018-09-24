@@ -183,9 +183,6 @@ For connecting to Office 365, ensure the data movement region determined above i
 |----------------------------------|---------------------------------------------|
 | **North America**                | EAST US 2                                   |
 |                                  | EAST US                                     |
-|                                  | Central US                                  |
-|                                  | North Central US                            |
-|                                  | South Central US                            |
 |                                  | West Central US                             | 
 |                                  | West US                                     |
 |                                  | West US 2                                   |  
@@ -194,7 +191,6 @@ For connecting to Office 365, ensure the data movement region determined above i
 |                                  | North Europe                                |
 |                                                                                |
 | **Asia-Pacific**                 | Southeast Asia                              |
-|                                  | East Asia                                   |
 
 ## Integration with Privileged Access Management
 ### Overview
