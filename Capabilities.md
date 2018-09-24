@@ -23,13 +23,15 @@ The following Sinks are supported for a copy activity with Office 365 as the sou
 - Azure Storage Blob
 - Azure Data Lake Storage Gen 2
 
-Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/tree/master/ARMTemplates) for samples of each sink type.
+Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/tree/master/ARMTemplates) for samples of each sink type.
 
 The output files will be of format Json lines. The output format is fixed and there is no support for modifying the format of the output.
 
 ## Policies
 The following Azure policies are supported for an Azure Managed Application built using Office 365 data:
 - [ADLS Gen1 Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/enforce-datalakestore-encryption)
+
+Inclusion of the following policies is coming soon:
 - [Blob Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/req-store-acct-enc)
 - [SQL Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/sql-database-encryption-audit)
 - [SQL Auditing Enabled Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/sql-server-audit)
@@ -56,7 +58,6 @@ Example of a `SourceLinkedService` with two groups:
         "type": "Office365",
         "description": "Source O365 linked service",
         "typeProperties": {
-            "flightingFeatures": "EnableDataVault",
             "office365tenantId": "[subscription().tenantId]",
             "PrivacyPolicyUri": "http://www.wkw.com/privacy",
             "TermsOfUseUri": "http://www.wkw.com/tos",
@@ -197,9 +198,9 @@ For connecting to Office 365, ensure the data movement region determined above i
 
 ## Integration with Privileged Access Management
 ### Overview
-Pipelines that copy data from Office365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/On-boarding) on how to set up the data access approver group. Approvals persist for 6 months, and one approval is needed per copy activity in the pipeline. 
+Pipelines that copy data from Office365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-get-started) on how to set up the data access approver group. Approvals persist for 6 months, and one approval is needed per copy activity in the pipeline. 
 
-Approval request emails will be sent to the each member of the approver group to notify them when copy activities request access to extract Office365 data. Refer [here](https://github.com/OfficeDev/ManagedAccessMSGraph/wiki/Approving-a-data-access-request) on how to approve requests. Approvers can approve or deny these requests, or revoke a previously approved request.
+Approval request emails will be sent to the each member of the approver group to notify them when copy activities request access to extract Office365 data. Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-a-data-access-request) on how to approve requests. Approvers can approve or deny these requests, or revoke a previously approved request.
 > **NOTE:** In the future, approvers will be able to approve, deny, revoke and view all requests through the Office Admin portal.
 
 Every request will always include details about the data set and the users from whom data is being extracted:
