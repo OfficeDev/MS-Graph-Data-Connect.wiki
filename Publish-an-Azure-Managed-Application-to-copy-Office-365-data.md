@@ -127,7 +127,8 @@ The ARM template created in Step 1, only deploys the resource for the trigger de
 
 ### Step 3: Publish
 
-Please see, [Publish a service catalog application](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#package-the-files) to publish the application.
+* To publish your application for consumption within your organization: [Publish a service catalog application](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#package-the-files)
+* To publish your application for all Azure customers in the Azure Marketplace: [Publish an Azure Marketplace application](https://docs.microsoft.com/en-us/azure/managed-applications/publish-marketplace-app) 
 
 ### Sample
 
