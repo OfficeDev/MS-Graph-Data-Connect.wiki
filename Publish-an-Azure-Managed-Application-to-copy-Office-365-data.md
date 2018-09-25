@@ -48,7 +48,7 @@ Please save the ARM template created in this step. This will need to be used in 
 
 ### Step 2: Create a managed application 
 
-Please follow the instructions [create the resource template](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#create-the-resource-template) with the following sections; [create the user interface definition](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#create-the-user-interface-definition)
+Please follow the instructions to 1) [create the resource template](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#create-the-resource-template) with the following sections; 2) [create the user interface definition](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#create-the-user-interface-definition)
 
 #### Office 365 Data Pipeline
 
