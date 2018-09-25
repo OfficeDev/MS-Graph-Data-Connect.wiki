@@ -4,7 +4,7 @@
     * [Samples](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Run-Azure-Data-Factory-pipelines-to-copy-Office-365-Data#samples)
 2. [Publish an Azure Managed Application to copy Office 365 data](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Publish-an-Azure-Managed-Application-to-copy-Office-365-data)
     * [Create a managed application](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Publish-an-Azure-Managed-Application-to-copy-Office-365-data#step-2-create-a-managed-application)
-    * [Publish a managed application](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Publish-an-Azure-Managed-Application-to-copy-Office-365-data#step-2-create-a-managed-application)
+    * [Publish a managed application](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Publish-an-Azure-Managed-Application-to-copy-Office-365-data#step-3-publish-a-managed-application)
 3. [Capabilities](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities)
     * [ADF Sinks](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#adf-sinks)
     * [Compliance Policies](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#policies)
