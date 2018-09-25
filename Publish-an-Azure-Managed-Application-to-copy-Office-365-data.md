@@ -46,7 +46,7 @@ Please following the instructions [here](https://docs.microsoft.com/en-us/azure/
 
 Please save the ARM template created in this step. This will need to be used in the **mainTempate.json** file for the service catalog deployment.
 
-### Step 2: Create a service catalog application
+### Step 2: Create a managed application 
 
 Please follow the instructions [here](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app) with the following sections:
 
