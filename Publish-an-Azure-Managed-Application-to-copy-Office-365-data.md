@@ -29,16 +29,16 @@ We recommend you familiarize yourself with the following concepts before proceed
 - [Azure Managed App](https://docs.microsoft.com/en-us/azure/managed-applications/)
 - [Running an Azure Data Factory Pipeline to copy Office 365 Data](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365)
 
-## Create a Service Catalog Application to Copy Office 365 data
+## Create a Managed Application to Copy Office 365 data
 
 ### Overview
 
-In order to create a service catalog application, you need to perform the following steps:
+In order to create a managed application, you need to perform the following steps:
 
 > 
 > * Create a data factory with a pipeline to copy Office 365 data
-> * Create a service catalog application
-> * Publish a service catalog application.
+> * Create a managed application
+> * Publish a managed application application.
 
 ### Step 1: Create a data factory with a pipeline to copy Office 365 data
 
@@ -48,7 +48,7 @@ Please save the ARM template created in this step. This will need to be used in 
 
 ### Step 2: Create a managed application 
 
-Please follow the instructions [here](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app) with the following sections:
+Please follow the instructions [create the resource template](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#create-the-resource-template) with the following sections; [create the user interface definition](https://docs.microsoft.com/en-us/azure/managed-applications/publish-service-catalog-app#create-the-user-interface-definition)
 
 #### Office 365 Data Pipeline
 
