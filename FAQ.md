@@ -36,6 +36,16 @@ Pipelines, by definition, consist of a set of activities to copy Office 365 Data
 
 Requests approved by Office data request approvers are valid for 6 months for data access as long as the scope of the request remains the same. After 6 months, a new request will be triggered automatically for approval. Any changes to the shape of the data will also trigger a new PAM request flow.
 
+### I am running into `... is not digitally signed. You cannot run this script on the current`
+
+Please make sure to grant the SPN access to the destination ADLS store in the ARM template of your application, to get the AAD Id of the SPN, run the following command in Azure Powershell: 
+
+`Get-AzureRmADServicePrincipal -SearchString "DisplayName of the SPN" | fl Id`
+
+       "initialUser": "[parameters('destinationServicePrincipalAadId')]"
+
 ### I am running into something else?
 
 Please follow the guidelines here to reach out to us [Contact Us](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Contact-Us.md).
+
+
