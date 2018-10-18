@@ -176,8 +176,9 @@ In the `InputDataset`, you can add a `predicate` field under `typeProperties` of
 ```
 
 ## Data Regions
-Refer [here](https://docs.microsoft.com/en-us/azure/data-factory/concepts-integration-runtime#integration-runtime-location) to understand how ADF computes the data movement region.
-For connecting to Office 365, ensure the data movement region determined above is in the same region where the **Office365Tenant** users' mailbox is located. Below is a mapping between the Office Region and the Azure Regions.
+Every data factory has a Azure Integration runtime that is auto resolved as the default behavior unless an Azure IR is explicitly defined. For the auto resolved Azure IR, the region will be location of the sink and if not detectable it will be the region of the data factory.
+Refer [here](https://docs.microsoft.com/en-us/azure/data-factory/concepts-integration-runtime#integration-runtime-location) to understand more details of how ADF computes the data movement region.
+For connecting to Office 365, ensure the data movement region determined above is in the same region where the **Office365Tenant** users' mailbox is located. Users' mailbox that are not located in the computed data movement region are dropped during extraction. In the event that none of the users' mailbox matches the azure data movement region, the pipeline will fail. Below is a mapping between the Office Region and the Azure Regions.
 
 | Office Region                    | Azure Region                                |
 |----------------------------------|---------------------------------------------|
