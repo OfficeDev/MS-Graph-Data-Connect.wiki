@@ -11,7 +11,7 @@ If you would like to see additional data sets supported, please [let us know](ht
 |BasicDataSet_v0.Event_v0|This table contains the events in each user's calendar. This corresponds to events in the [Outlook calendar API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/event)|
 |BasicDataSet_v0.Message_v0|This table contains the message in each user's mailbox. This corresponds to messages in the [Outlook mail API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/message)|
 |BasicDataSet_v0.SentItem_v0|This table contains the messages sent from each user's mailbox. This corresponds to messages in the [Outlook mail API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/message)|
-|BasicDataSet_v0.User_v0|This table contains user information (DisplayName, UserPrincipalName, etc). This corresponds to users in the [Outlook user API](https://developer.microsoft.com/en-us/graph/docs/api-reference/beta/resources/user)|
+|BasicDataSet_v0.User_v0|This table contains user information (DisplayName, UserPrincipalName, etc). This corresponds to users in the [Outlook user API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/user)|
 |BasicDataSet_v0.MailboxSettings_v0|This table contains the mailbox settings of each user. This corresponds to [Outlook Mailbox Settings API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/api/user_get_mailboxsettings)|
 |BasicDataSet_v0.MailFolder_v0|This table contains the mail folders from each user's mailbox. This corresponds to the [Outlook mail folder API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/mailfolder)|
 
