@@ -195,7 +195,7 @@ For connecting to Office 365, ensure the data movement region determined above i
 | **Australia**                    | *Australia East                             |
 |                                  | *Australia Southeast                        |
 
-* - These regions only support blob as destination sink
+[*] - These regions only support blob as destination sink
 ## Integration with Privileged Access Management
 ### Overview
 Pipelines that copy data from Office 365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-get-started) on how to set up the data access approver group. Approvals persist for 6 months, and one approval is needed per copy activity in the pipeline. 
