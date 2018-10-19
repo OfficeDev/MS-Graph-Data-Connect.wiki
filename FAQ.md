@@ -6,12 +6,12 @@ Microsoft Graph data connect brings Office 365 data and Azure resources to devel
 
 More info [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Intro-to-Euclid.md)
 
-### What limitations are there in Microsoft Graph data connect?
+### What is included in the Microsoft Graph data connect preview?
 
-While we continue to add new features and expand the availability of our platform, there are a number of limitations that you should be aware of before trying out the platform.  We apologize if these limitations affect your scenario, please do let us know if you are blocked because of any of these limitations [Contact Us](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Contact-Us.md). 
+While we continue to add new features and expand the availability of our platform, there are a number of limitations that you should be aware of before trying out the platform.  We apologize if these limitations affect your scenario, please do let us know if you are blocked because of any of these limitations [Contact Us](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Contact-Us.md).
 
-* [Supported Datasets](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#datasets): we are working as quickly as we can to add more datasets, the please check back often! 
-* [Supported Data Regions](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#data-regions): we are only available in a limited number of Office 365 regions.
+* Please see which [datasets are supported](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#datasets). We are working as quickly as we can to add more datasets and please check back often! 
+* Please see which [regions of Office 365 organizations are supported]](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#data-regions). Only Office 365 organizations homed in these regions may be used in Microsoft graph data connect while in preview.
 
 ### Where do I find sample ARM templates?
 
