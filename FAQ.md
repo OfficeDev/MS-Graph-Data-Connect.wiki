@@ -1,10 +1,17 @@
 Please use this as a general guide for answers to frequently asked questions. We aim to keep this up-to-date, however, if we cannot answer your question here, then please follow the guidelines here to reach out to us [contact us](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Contact-Us).
 
-### What is Microsoft Graph Data Connect?
+### What is Microsoft Graph data connect?
 
-Microsoft Graph Data Connect brings Office 365 data and Azure resources to developers through a core data pipeline. This enables them to easily build intelligent applications with Microsoft's most valuable data and best development tools, all within the Microsoft secure cloud.
+Microsoft Graph data connect brings Office 365 data and Azure resources to developers through a core data pipeline. This enables them to easily build intelligent applications with Microsoft's most valuable data and best development tools, all within the Microsoft secure cloud.
 
 More info [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Intro-to-Euclid.md)
+
+### Current limitations of Microsoft Graph data connect?
+
+While we continue to add new features and expand the availability of our platform, there are a number of limitations that you should be aware of before trying out the platform.  We apologize if these limitations affect your scenario, please do let us know if you are blocked because of any of these limitations [Contact Us](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Contact-Us.md). 
+
+* Datasets -  we only support a limited set of Graph resources, we are working as quickly as we can to add more data sets, please check back often!  [Supported Datasets](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#datasets)
+* Regions - we are only available in a limited number of Office 365 regions: [Supported Data Regions](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#data-regions) 
 
 ### Where do I find sample ARM templates?
 
