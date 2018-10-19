@@ -10,8 +10,8 @@ More info [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/
 
 While we continue to add new features and expand the availability of our platform, there are a number of limitations that you should be aware of before trying out the platform.  We apologize if these limitations affect your scenario, please do let us know if you are blocked because of any of these limitations [Contact Us](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Contact-Us.md). 
 
-* Datasets -  we only support a limited set of Graph resources, we are working as quickly as we can to add more data sets, please check back often!  [Supported Datasets](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#datasets)
-* Regions - we are only available in a limited number of Office 365 regions: [Supported Data Regions](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#data-regions) 
+* [Supported Datasets](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#datasets): we are working as quickly as we can to add more datasets, the please check back often! 
+* [Supported Data Regions](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Capabilities#data-regions): we are only available in a limited number of Office 365 regions.
 
 ### Where do I find sample ARM templates?
 
