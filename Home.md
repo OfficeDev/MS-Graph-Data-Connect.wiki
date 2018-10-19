@@ -8,6 +8,8 @@ Microsoft Graph data connect brings Office 365 data and Azure resources to softw
 
 This wiki contains important information to help you get started using data connect. Reference the side bar for important content and our [documentation](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-overview) on the Microsoft Graph site for more overview information.
 
+Before you get started, please take a look at the [limitations](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/FAQ#what-limitations-are-there-in-microsoft-graph-data-connect) of our platform.
+
 ## Providing feedback 
 We welcome contributions by submitting bug reports, suggesting new features, commenting on new ideas, or even by submitting pull requests.
 
