@@ -6,7 +6,7 @@ Microsoft Graph data connect brings Office 365 data and Azure resources to devel
 
 More info [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Intro-to-Euclid.md)
 
-### Current limitations of Microsoft Graph data connect?
+### What limitations are there in Microsoft Graph data connect?
 
 While we continue to add new features and expand the availability of our platform, there are a number of limitations that you should be aware of before trying out the platform.  We apologize if these limitations affect your scenario, please do let us know if you are blocked because of any of these limitations [Contact Us](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Contact-Us.md). 
 
