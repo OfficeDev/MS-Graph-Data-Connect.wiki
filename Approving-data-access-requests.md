@@ -20,7 +20,7 @@ Pipelines that extract data from Office 365 into Azure must be approved by a mem
    Get-ElevatedAccessRequest | ?{$_.RequestStatus -eq 'Pending'}
    ```
 
-3. Take a closer look at the **context** field of the request you are interested in
+3. Take a closer look at the **context** field of the request you are interested in. Also note the value from the Id property, this will be needed to interact with requests in later steps. 
    >**NOTE:** The context field of the data access request describes the parameters and properties of the copy activity.
 
    ```powershell
@@ -47,7 +47,7 @@ Pipelines that extract data from Office 365 into Azure must be approved by a mem
    Columns                      Subject:string, HasAttachments:bool, End:DateTime, Start:DateTime, ResponseStatus:string, Organizer:Object, Attendees:string, Importance:string, Sensitivity:...
    ```
 
-4. Approve/Deny the request
+4. Approve/Deny the request using the value for Id from step (3) for the -RequestId parameter
 
    ```powershell
    Approve-ElevatedAccessRequest -RequestId $requestId -Comment "Yay!!"
@@ -57,17 +57,17 @@ Pipelines that extract data from Office 365 into Azure must be approved by a mem
 ## Revoking Requests
 Data Access Approvers can revoke the approval for a previously approved request.
 
-1. Find the request for which approval needs to be revoked.
+1. Find the request for which approval needs to be revoked. This can be done by inspecting all requests or by looking for requests that have ApprovalStatus set to true.
 
    ```powershell 
-   Get-ElevatedAccessRequest -RequestId $requestId
+   Get-ElevatedAccessRequest | ?{$_.ApprovalStatus -eq 'Approved'}
    ```
    The response will have two fields indicating that the request has been approved.
    ```powershell
    ApprovalStatus              : Approved
    RequestStatus               : Completed
    ```
-2. Revoke this request.
+2. Revoke this request. Similar to approving requests, the value for Id is what is required in the -RequestId parameter. 
    ```powershell 
    Revoke-ElevatedAccessAuthorization -Comment "Revoking this request!" -RequestId $requestId
    ```
