@@ -15,12 +15,13 @@ Pipelines that extract data from Office 365 into Azure must be approved by a mem
    ```
 
 2. Find all pending requests
+   >**NOTE:** The value in the Identity property will be used to identify and approve or deny the request. Note this value and use it in the -RequestId parameter. 
 
    ```powershell
    Get-ElevatedAccessRequest | ?{$_.RequestStatus -eq 'Pending'}
    ```
 
-3. Take a closer look at the **context** field of the request you are interested in. Also note the value from the Id property, this will be needed to interact with requests in later steps. 
+3. Take a closer look at the **context** field of the request you are interested in. 
    >**NOTE:** The context field of the data access request describes the parameters and properties of the copy activity.
 
    ```powershell
@@ -47,7 +48,7 @@ Pipelines that extract data from Office 365 into Azure must be approved by a mem
    Columns                      Subject:string, HasAttachments:bool, End:DateTime, Start:DateTime, ResponseStatus:string, Organizer:Object, Attendees:string, Importance:string, Sensitivity:...
    ```
 
-4. Approve/Deny the request using the value for Id from step (3) for the -RequestId parameter
+4. Approve/Deny the request using the value for Identity for the -RequestId parameter
 
    ```powershell
    Approve-ElevatedAccessRequest -RequestId $requestId -Comment "Yay!!"
@@ -67,7 +68,7 @@ Data Access Approvers can revoke the approval for a previously approved request.
    ApprovalStatus              : Approved
    RequestStatus               : Completed
    ```
-2. Revoke this request. Similar to approving requests, the value for Id is what is required in the -RequestId parameter. 
+2. Revoke this request. Similar to approving requests, the value for Identity is what is required in the -RequestId parameter. 
    ```powershell 
    Revoke-ElevatedAccessAuthorization -Comment "Revoking this request!" -RequestId $requestId
    ```
