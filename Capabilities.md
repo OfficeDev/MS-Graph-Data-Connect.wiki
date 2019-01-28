@@ -208,7 +208,7 @@ For connecting to Office 365, the data movement region determined above should b
 ### Overview
 Pipelines that copy data from Office 365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-get-started) on how to set up the data access approver group. Approvals persist for 6 months, and one approval is needed per copy activity in the pipeline. 
 
-Approval request emails will be sent to the each member of the approver group to notify them when copy activities request access to extract Office 365 data. Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-a-data-access-request) on how to approve requests. Approvers can approve or deny these requests, or revoke a previously approved request.
+Approval request emails will be sent to the each member of the approver group to notify them when copy activities request access to extract Office 365 data. Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests) on how to approve requests. Approvers can approve or deny these requests, or revoke a previously approved request.
 > **NOTE:** In the future, approvers will be able to approve, deny, revoke and view all requests through the Office Admin portal.
 
 Every request will always include details about the data set and the users from whom data is being extracted:
