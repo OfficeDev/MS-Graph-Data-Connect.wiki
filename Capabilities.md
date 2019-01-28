@@ -7,13 +7,15 @@ If you would like to see additional data sets supported, please [let us know](ht
 
 |Data set name|Description|
 |-------------|-----------|
-|BasicDataSet_v0.Contact_v0|This table contains contact information from each user's address book. This corresponds to [Outlook personal contacts](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/contact)| 
-|BasicDataSet_v0.Event_v0|This table contains the events in each user's calendar. This corresponds to events in the [Outlook calendar API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/event)| 
-|BasicDataSet_v0.Message_v0|This table contains the message in each user's mailbox. This corresponds to messages in the [Outlook mail API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/message)| 
-|BasicDataSet_v0.SentItem_v0|This table contains the messages sent from each user's mailbox. This corresponds to messages in the [Outlook mail API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/message)| 
-|BasicDataSet_v0.User_v0|This table contains user information (DisplayName, UserPrincipalName, etc). This corresponds to users in the [Outlook user API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/user)| 
-|BasicDataSet_v0.MailboxSettings_v0|This table contains the mailbox settings of each user. This corresponds to [Outlook Mailbox Settings API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/api/user_get_mailboxsettings)| 
-|BasicDataSet_v0.MailFolder_v0|This table contains the mail folders from each user's mailbox. This corresponds to the [Outlook mail folder API](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/mailfolder)| 
+|BasicDataSet_v0.Contact_v0|This table contains contact information from each user's address book. This schema for this entity corresponds to the [Microsoft Graph personal contacts schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/contact)| 
+|BasicDataSet_v0.Event_v0|This table contains the events in each user's calendar. This schema for this entity corresponds to the [Microsoft Graph calendar events schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/event)| 
+|BasicDataSet_v0.Message_v0|This table contains the message in each user's mailbox. This schema for this entity corresponds to the [Microsoft Graph messages schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/message)| 
+|BasicDataSet_v0.SentItem_v0|This table contains the messages sent from each user's mailbox. This schema for this entity corresponds to the [Microsoft Graph messages schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/message)| 
+|BasicDataSet_v0.User_v0|This table contains user information (DisplayName, UserPrincipalName, etc). This schema for this entity corresponds to the [Microsoft Graph users schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/user)| 
+|BasicDataSet_v0.MailboxSettings_v0|This table contains the mailbox settings of each user. This schema for this entity corresponds to the [Microsoft Graph mailbox settings schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/api/user_get_mailboxsettings)| 
+|BasicDataSet_v0.MailFolder_v0|This table contains the mail folders from each user's mailbox. This schema for tese entities corresponds to the [Microsoft Graph mail folders schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/mailfolder)|
+|BasicDataSet_v0.Manager_v0|This table contains user information for the manager of each user. This schema for these entities corresponds to [Microsoft Graph user schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/user)|
+|BasicDataSet_v0.DirectReport_v0|This table contains user information about the employees that directly report to each user. The schema for these entities corresponds to the [Microsoft Graph user schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/user)|  
 
 To play around further with the Graph API, check the [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer)
 
