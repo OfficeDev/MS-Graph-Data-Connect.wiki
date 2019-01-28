@@ -75,6 +75,7 @@ Example of a `SourceLinkedService` with two groups:
     }
 }
 ```
+Only users within the Office 365 organization being queried are supported. Guest users are not supported, even if they are in the same Office 365 organization being queried. 
 
 ## Filters
 A filter or predicate expression that evaluates to True or False can be used to filter out rows of data extracted from the Office 365 dataset. 
