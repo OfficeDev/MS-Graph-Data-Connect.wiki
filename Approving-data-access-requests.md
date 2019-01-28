@@ -8,7 +8,7 @@ Pipelines that extract data from Office 365 into Azure must be approved by a mem
     >**NOTE**: You do not need to enable Multi-Factor authentication for your Organization to use these steps while connecting to Exchange Online PowerShell. Connecting with MFA creates an OAuth token that is used by PAM for signing your requests.
 
 ## Approving Requests
-1. Login with your account. Note that you must be part of the configured data access approver group in order to be able to approve, deny or revoke requests.
+1. Login with your account. Note that you must be part of the configured data access approver group in order to be able to approve, deny or revoke requests. Guest users cannot approve requests, even if they are in the approver group. 
 
    ```powershell
    Connect-EXOPSSession
