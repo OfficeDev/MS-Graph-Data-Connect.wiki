@@ -18,6 +18,10 @@ As seen in the blow samples, the created ARM template only deploys the resource 
     },
 ```
 
+## Copy Rate
+
+Microsoft Graph data connect is a bulk data copy functionality, and it is optimized for large amounts of data. For large numbers of users and many records, data connect may be hundreds to thousands of times faster than calling the Microsoft Graph REST API. The design goal for Microsoft Graph data connect is to copy 12 months of communications history for any number of users within 24 hours. On the other hand, if you are copying small amounts of data, expect the pipeline to run for at least 30 minutes.
+
 ## Samples
 
 Listed below are samples that should enable you to bootstrap into successfully copying data from Office 365.
