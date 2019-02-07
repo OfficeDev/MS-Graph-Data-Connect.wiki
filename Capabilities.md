@@ -82,32 +82,29 @@ A filter or predicate expression that evaluates to True or False can be used to 
 
 Currently, predicate based filtering is supported on the following columns of Office 365 datasets:
 
-| Dataset Name                | Columns that support filtering                                              | Default Range |
-|-----------------------------|-----------------------------------------------------------------------------| ------- | 
-| BasicDataSet_v0.Contact_v0  | CreatedDateTime<br>LastModifiedDateTime                                     | `now - 30d < CreatedDateTime < now` |
-| BasicDataSet_v0.Event_v0    | CreatedDateTime<br>LastModifiedDateTime                                     | `now - 30d < CreatedDateTime < now` |
-| BasicDataSet_v0.Message_v0  | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | `now - 30d < ReceivedDateTime < now` |
-| BasicDataSet_v0.SentItem_v0 | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | `now - 30d < SentDateTime < now` |
+| Dataset Name                | Columns that support filtering                                              | 
+|-----------------------------|-----------------------------------------------------------------------------| 
+| BasicDataSet_v0.Contact_v0  | CreatedDateTime<br>LastModifiedDateTime                                     | 
+| BasicDataSet_v0.Event_v0    | CreatedDateTime<br>LastModifiedDateTime                                     | 
+| BasicDataSet_v0.Message_v0  | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | 
+| BasicDataSet_v0.SentItem_v0 | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | 
 
-If no predicate is specified, by default the last 30 days of data is fetched.
+Predicate is mandatory for the above datasets.
 
 The predicate expression specified in the ARM template must follow these rules:
-- There should be a maximum of two predicates per expression, separated by AND, OR, && or || operator and each must evaluate to a boolean value
+- There should be two predicates per expression, separated by AND or && operator and each must evaluate to a boolean value
 - Each predicate should be in the format `<Filterable column of table> <Predicate operator> <Datetime value>`
 - **Filterable column of table** - This should be one of the filterable columns of the table that needs to be extracted. Please refer to the table above to see the list of filterable columns for each supported table.
-- **Predicate operator** - This can be one of the following: `<`, `>`, `<=`, `>=`, `!=`, `gt`, `lt`, `ge`, `le`, `ne`
+- **Predicate operator** - This can be one of the following: `>=`, `<=`, `ge`, `le`
 - **DateTime value** - This is the value of the columns that the rows will be filtered on. The following datetime patterns are supported
     - Short date pattern, example: `2016/10/28`
     - General date/time pattern (long time), example: `6/15/2009 1:45:30 PM`
     - Roundtrip date/time pattern, examples: `2018-06-20T00:00:27Z`, `2018-06-20`, `2017-10-28T08:50:27`, `2017-10-28T08:50:27.000`, `2017-10-28T08:50:27.0000000+03:00`
 - Examples of valid predicates for BasicDataSet_v0.Event_v0 dataset:
-    - `CreatedDateTime > 2016-10-28T15:50:27 || LastModifiedDateTime < 2018-06-20T08:50:27.000`
-    - `CreatedDateTime gt 2016/10/28 10:50:27 AM OR CreatedDateTime le 2018-06-20`
-    - `CreatedDateTime != 2016/10/28 AND LastModifiedDateTime ne 2018-06-20T08:50:27.0000000+03:00`
-    - `CreatedDateTime >= 2016/10/28 && LastModifiedDateTime lt 2018-06-20T13:45:27.0000000-07:00`
-    - `CreatedDateTime lt 2018-06-20`
+    - `CreatedDateTime >= 2016-10-28T15:50:27 && LastModifiedDateTime <= 2018-06-20T08:50:27.000`
+    - `CreatedDateTime ge 2016/10/28 10:50:27 AM AND CreatedDateTime le 2018-06-20`
 - Expressions and functions can also appear inside predicate, using a feature called string interpolation where expressions are wrapped in @{ ... }, for details refer to [Expressions and functions in Azure Data Factory](https://docs.microsoft.com/en-us/azure/data-factory/control-flow-expression-language-functions):
-    - `CreatedDateTime >= @{formatDateTime(adddays(utcnow(), -5), 'yyyy-MM-dd')}`
+    - `CreatedDateTime >= @{formatDateTime(adddays(utcnow(), -10), 'yyyy-MM-dd')} AND CreatedDateTime le @{formatDateTime(utcnow(), 'yyyy-MM-dd')} `
 
 In the `InputDataset`, you can add a `predicate` field under `typeProperties` of Office365Table source dataset. Here's an example of the Office365Table source dataset with a predicate:
 ```
@@ -174,7 +171,7 @@ In the `InputDataset`, you can add a `predicate` field under `typeProperties` of
         ],
         "typeProperties": {
             "tableName": "BasicDataSet_v0.Event_v0",
-            "predicate": "CreatedDateTime >= 2016/10/28 OR CreatedDateTime <= 2018-06-20"
+            "predicate": "CreatedDateTime >= 2016-10-20T00:00:27Z AND CreatedDateTime <= 2018-06-20T10:10:27Z"
         },
         "external": true
     }
