@@ -104,7 +104,7 @@ The predicate expression specified in the ARM template must follow these rules:
     - `CreatedDateTime >= 2016-10-28T15:50:27 && LastModifiedDateTime <= 2018-06-20T08:50:27.000`
     - `CreatedDateTime ge 2016/10/28 10:50:27 AM AND CreatedDateTime le 2018-06-20`
 - Expressions and functions can also appear inside predicate, using a feature called string interpolation where expressions are wrapped in @{ ... }, for details refer to [Expressions and functions in Azure Data Factory](https://docs.microsoft.com/en-us/azure/data-factory/control-flow-expression-language-functions):
-    - `CreatedDateTime >= @{formatDateTime(adddays(utcnow(), -10), 'yyyy-MM-dd')} AND CreatedDateTime le @{formatDateTime(utcnow(), 'yyyy-MM-dd')} `
+    - `CreatedDateTime >= @{formatDateTime(adddays(utcnow(), -10), 'yyyy-MM-dd')} AND  CreatedDateTime le @{formatDateTime(utcnow(), 'yyyy-MM-dd')} `
 
 In the `InputDataset`, you can add a `predicate` field under `typeProperties` of Office365Table source dataset. Here's an example of the Office365Table source dataset with a predicate:
 ```
