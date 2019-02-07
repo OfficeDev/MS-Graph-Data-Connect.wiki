@@ -89,7 +89,7 @@ Currently, predicate based filtering is supported on the following columns of Of
 | BasicDataSet_v0.Message_v0  | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | 
 | BasicDataSet_v0.SentItem_v0 | CreatedDateTime<br>LastModifiedDateTime<br>ReceivedDateTime<br>SentDateTime | 
 
-Predicate is mandatory for the above datasets.
+Predicate expression is mandatory for the above datasets.
 
 The predicate expression specified in the ARM template must follow these rules:
 - There should be two predicates per expression, separated by AND or && operator and each must evaluate to a boolean value
