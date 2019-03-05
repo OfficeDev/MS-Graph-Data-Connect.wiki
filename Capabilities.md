@@ -30,6 +30,8 @@ Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/tree/master/ARMT
 
 The output files will be of format Json lines. The output format is fixed and there is no support for modifying the format of the output.
 
+Service Principal authentication is the only supported authentication mechanism for all sink types in a copy activity with Office 365 as the source. 
+
 ## Policies
 The following Azure policies are supported for an Azure Managed Application built using Office 365 data:
 - [ADLS Gen1 Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/enforce-datalakestore-encryption)
