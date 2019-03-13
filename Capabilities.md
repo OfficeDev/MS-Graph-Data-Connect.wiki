@@ -207,19 +207,30 @@ For connecting to Office 365, the data movement region determined above should b
 ### Overview
 Pipelines that copy data from Office 365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-get-started) on how to set up the data access approver group. Approvals persist for 6 months, and one approval is needed per copy activity in the pipeline. 
 
-Approval request emails will be sent to the each member of the approver group to notify them when copy activities request access to extract Office 365 data. Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests) on how to approve requests. Approvers can approve or deny these requests, or revoke a previously approved request.
-> **NOTE:** In the future, approvers will be able to approve, deny, revoke and view all requests through the Office Admin portal.
+Approval request emails will be sent to the each member of the approver group to notify them when copy activities request access to extract Office 365 data. Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests) on how to approve requests. Approvers can approve or deny these requests, specify a user group that should be scrubbed out of extracted data or revoke a previously approved request.
 
 Every request will always include details about the data set and the users from whom data is being extracted:
 * `DataTable`: The data set being extracted (e.g Sent Items)
 * `Columns`: The list of columns being extracted from the data table (e.g Sent DateTime)
 * `AllowedGroups`: The group(s) of users against whom the pipeline is extracting data. If the list of groups is empty, then the pipeline is requesting access to data from ALL users in the tenant.
 * `OutputUri`: The output path in which the extracted data will be stored.
+* `SourceTenantId`: The tenant ID whose data is being extracted.
+* `InstallerIdentity`: The identity of the app installer.
 
 There are also some fields in the request that will be available only in some cases:
 * Application Name and the Marketplace URI (available only for Azure Marketplace Applications)
 * Links to the application's privacy policy and terms of service (available only if the application provides it)
 * The compliance policies that the application enforces, such as data encryption at rest in the output storage location. (available only for Azure Marketplace Applications)
+* Deny List: The user group that can be scrubbed out of the extracted data. This field is empty as a part of the request for datasets that support privacy scrubbing of extracted data. It can be populated by the member of the approver group who approves the request. To see how to specify the deny list during approval, please refer [here]( https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests)
+
+### Privacy Scrubbing
+The member of the approver group who approves the request can specify the name of one user group whose data would be scrubbed out of extracted data. The rows containing email addresses corresponding to the members of the denied group will be scrubbed out of extracted data. For more details on how to specify the denied group during approval, please refer [here]( https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests)
+The following table shows the names of the datasets and the columns whose contents are checked for privacy scrubbing:
+Dataset name	Columns used for deny-list based scrubbing
+BasicDataSet_v0.Message_v0	Sender, From, ToRecipients, CcRecipients, BccRecipients
+BasicDataSet_v0.SentItem_v0	Sender, From, ToRecipients, CcRecipients, BccRecipients
+BasicDataSet_v0.Event_v0	Organizer, Attendees
+BasicDataSet_v0.Contact_v0	EmailAddresses
 
 ### Approval Behavior
 Approval requests are based on the Azure Data Factory, Pipeline and Copy Activity names. Every copy activity run will 
