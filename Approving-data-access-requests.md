@@ -1,13 +1,14 @@
 Pipelines that extract data from Office 365 into Azure must be approved by a member of a data access request approver group. 
 
-## Prerequisities
+## Using Powershell
+### Prerequisities
 
 1. Install the Exchange Online Powershell mode. See [here](https://docs.microsoft.com/en-us/powershell/exchange/exchange-online/connect-to-exchange-online-powershell/mfa-connect-to-exchange-online-powershell?view=exchange-ps#what-do-you-need-to-know-before-you-begin) for installation instructions.
 
 2. Connect to Exchange Online Powershell using multi-factor authentication. See [here](https://docs.microsoft.com/en-us/powershell/exchange/exchange-online/connect-to-exchange-online-powershell/mfa-connect-to-exchange-online-powershell?view=exchange-ps#what-do-you-need-to-know-before-you-begin) for instructions.
     >**NOTE**: You do not need to enable Multi-Factor authentication for your Organization to use these steps while connecting to Exchange Online PowerShell. Connecting with MFA creates an OAuth token that is used by PAM for signing your requests.
 
-## Approving Requests
+### Approving Requests
 1. Login with your account. Note that you must be part of the configured data access approver group in order to be able to approve, deny or revoke requests. Guest users cannot approve requests, even if they are in the approver group. 
 
    ```powershell
@@ -55,7 +56,18 @@ Pipelines that extract data from Office 365 into Azure must be approved by a mem
    Deny-ElevatedAccessRequest -RequestId $requestId -Comment "Nay!!"
    ```
 
-## Revoking Requests
+5. Approve the request with denied list
+
+   ```powershell
+   $request = Get-ElevatedAccessRequest -RequestId
+   $hash = $request.Context
+   $hash["DenyList"] = <Object ID of denied user group>;
+   Approve-ElevatedAccessRequest -RequestId $requestId -Comment "Yay!!" -RequestContext $hash
+   Deny-ElevatedAccessRequest -RequestId $requestId -Comment "Nay!!"
+   ```
+
+
+### Revoking Requests
 Data Access Approvers can revoke the approval for a previously approved request.
 
 1. Find the request for which approval needs to be revoked. This can be done by inspecting all requests or by looking for requests that have ApprovalStatus set to true.
@@ -96,3 +108,6 @@ Data Access Approvers can revoke the approval for a previously approved request.
    ApprovalStatus              : Approved
    RequestStatus               : Canceled
    ```
+
+
+
