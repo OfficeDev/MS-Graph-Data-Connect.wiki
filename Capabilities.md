@@ -227,6 +227,7 @@ There are also some fields in the request that will be available only in some ca
 The member of the approver group who approves the request can specify the name of one user group whose data would be scrubbed out of extracted data. The rows containing email addresses corresponding to the members of the denied group will be scrubbed out of extracted data. For more details on how to specify the denied group during approval, please refer [here]( https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests)
 
 The following table shows the names of the datasets and the columns whose contents are checked for privacy scrubbing:
+
 | Dataset name                     | Columns used for deny-list based scrubbing               |
 |----------------------------------|----------------------------------------------------------|
 | **BasicDataSet_v0.Message_v0**   | Sender, From, ToRecipients, CcRecipients, BccRecipients  |                                                                               
