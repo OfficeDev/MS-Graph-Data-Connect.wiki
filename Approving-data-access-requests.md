@@ -109,5 +109,25 @@ Data Access Approvers can revoke the approval for a previously approved request.
    RequestStatus               : Canceled
    ```
 
+## Using UX
+1. Log into office365 portal using admin credentials and navigate to Privileged Access page specified below. This will show you all the access requests (pending/approved/expired/denied)
+ https://admin.microsoft.com/AdminPortal/Home#/Settings/PrivilegedAccess
 
+![Publish internally or externally](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/images/PAM_page1.png)
+
+2. Click on the request that you are interested in
+
+![Publish internally or externally](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/images/PAM_page2.png)
+
+3. To select deny list for privacy scrubbing, click on the “DenyList” dropdown, and select the group that needs to be scrubbed, and then click “Approve”
+
+![Publish internally or externally](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/images/PAM_page3.png)
+
+4. To approve, click “Approve”
+
+5. To deny request, click “Deny”
+
+6. To revoke a previously approved request, click on the approved request that needs to be revoked, and click “Revoke”
+
+![Publish internally or externally](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/images/PAM_page4.png)
 
