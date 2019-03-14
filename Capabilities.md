@@ -224,7 +224,7 @@ There are also some fields in the request that will be available only in some ca
 * Deny List: The user group that can be scrubbed out of the extracted data. This field is empty as a part of the request for datasets that support privacy scrubbing of extracted data. It can be populated by the member of the approver group who approves the request. To see how to specify the deny list during approval, please refer [here]( https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests)
 
 ### Privacy Scrubbing
-The member of the approver group who approves the request can specify the name of one user group whose data would be scrubbed out of extracted data. The rows containing email addresses corresponding to the members of the denied group will be scrubbed out of extracted data. For more details on how to specify the denied group during approval, please refer [here]( https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests)
+The member of the approver group who approves the request can specify the name of one user group whose data would be scrubbed out of extracted data. The rows containing email addresses corresponding to the members of the denied group will be scrubbed out of extracted data. Groups nested within the denied group will be expanded and only users will be scrubbed out. For more details on how to specify the denied group during approval, please refer [here]( https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-data-access-requests)
 
 The following table shows the names of the datasets and the columns whose contents are checked for privacy scrubbing:
 
