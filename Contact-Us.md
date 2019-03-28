@@ -23,8 +23,8 @@ If your deployment fails send us:
 
 If your Azure Data Factory pipeline fails send us:
 
-- Error
-- RunID
+- Error information
+- The RunID of the copy activity that failed
 
 ##### How to find this info?
 
