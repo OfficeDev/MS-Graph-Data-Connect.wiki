@@ -201,7 +201,7 @@ For connecting to Office 365, the data movement region determined above should b
 |                                  | West Europe                                 |
 |                                                                                |
 | **Asia-Pacific**                 | East Asia                                   |
-| **Asia-Pacific**                 | Southeast Asia                              |
+|                                  | Southeast Asia                              |
 |                                                                                |
 | **Australia**                    | *Australia East                             |
 |                                  | *Australia Southeast                        |
