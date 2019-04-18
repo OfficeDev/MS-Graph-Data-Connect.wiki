@@ -28,9 +28,10 @@ The following Sinks are supported for a copy activity with Office 365 as the sou
 
 Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/tree/master/ARMTemplates) for samples of each sink type.
 
-The output files will be of format Json lines. The output format is fixed and there is no support for modifying the format of the output.
-
-Service Principal authentication is the only supported authentication mechanism for all sink types in a copy activity with Office 365 as the source. 
+A few additional important points to note are: 
+- The output files will be of format Json lines. The output format is fixed and there is no support for modifying the format of the output.
+- Service Principal authentication is the only supported authentication mechanism for all sink types in a copy activity with Office 365 as the source. 
+- When using Azure Storage Blob as the sink, you must ensure that your application has Storage Blob Data Contributor access to the Azure Storage Blob location. 
 
 ## Policies
 The following Azure policies are supported for an Azure Managed Application built using Office 365 data:
