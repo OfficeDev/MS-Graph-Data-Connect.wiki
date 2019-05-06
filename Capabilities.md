@@ -4,18 +4,10 @@ This document outlines a variety of different capabilities that the platform cur
 For information about the datasets supported through Microsoft Graph data connect, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-datasets) on the Microsoft Graph site. 
 
 ## ADF Sinks
-For information about the datasets supported through Microsoft Graph data connect, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-datasets) on the Microsoft Graph site.  
+For information about the ADF sinks supported through Microsoft Graph data connect, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-datasets) on the Microsoft Graph site.  
 
 ## Policies
-The following Azure policies are supported for an Azure Managed Application built using Office 365 data:
-- [ADLS Gen1 Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/enforce-datalakestore-encryption)
-
-Inclusion of the following policies is coming soon:
-- [Blob Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/req-store-acct-enc)
-- [SQL Encryption Required Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/sql-database-encryption-audit)
-- [SQL Auditing Enabled Policy](https://docs.microsoft.com/en-us/azure/azure-policy/scripts/sql-server-audit)
-
-When you select any of the policies during Azure marketplace publishing, the policy compliance status will be checked and enforced for all installations of your application.  All selected policies that are compliant will be shown to the data approvers as part of the data request. Any policy compliance violation would cause the pipeline run to fail and stop the data movement.
+For information about the Azure policies supported through Microsoft Graph data connect, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-policies) on the Microsoft Graph site. 
 
 ## User Selection
 
@@ -155,7 +147,7 @@ In the `InputDataset`, you can add a `predicate` field under `typeProperties` of
 ```
 
 ## Data Regions
-For information about the datasets supported through Microsoft Graph data connect, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-datasets) on the Microsoft Graph site. 
+For information about the Office 365 and Azure regions supported through Microsoft Graph data connect, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-datasets) on the Microsoft Graph site. 
 
 ## Integration with Privileged Access Management
 ### Overview
