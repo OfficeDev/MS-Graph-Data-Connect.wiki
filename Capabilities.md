@@ -1,37 +1,10 @@
 This document outlines a variety of different capabilities that the platform currently supports. 
 
 ## Datasets 
-Microsoft Graph data connect supports the following data sets today. To view the schemas for each data set, create a new data set in ADF and use the Schema tab to view it. More detailed steps are found in the UX walk through at the bottom of [Run Azure Data Factory pipelines to copy Office 365 Data](https://docs.microsoft.com/en-us/azure/data-factory/connector-office-365). 
-
-If you would like to see additional data sets supported, please [let us know](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Contact-Us).
-
-|Data set name|Description|
-|-------------|-----------|
-|BasicDataSet_v0.Contact_v0|This table contains contact information from each user's address book. The schema for these entities corresponds to the [Microsoft Graph personal contacts schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/contact)| 
-|BasicDataSet_v0.Event_v0|This table contains the events in each user's calendar. The schema for these entities corresponds to the [Microsoft Graph calendar events schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/event)| 
-|BasicDataSet_v0.Message_v0|This table contains the message in each user's mailbox. The schema for these entities corresponds to the [Microsoft Graph messages schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/message)| 
-|BasicDataSet_v0.SentItem_v0|This table contains the messages sent from each user's mailbox. The schema for these entities corresponds to the [Microsoft Graph messages schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/message)| 
-|BasicDataSet_v0.User_v0|This table contains user information (DisplayName, UserPrincipalName, etc).| 
-|BasicDataSet_v0.MailboxSettings_v0|This table contains the mailbox settings of each user. The schema for these entities corresponds to the [Microsoft Graph mailbox settings schema](https://docs.microsoft.com/en-us/graph/api/resources/mailboxsettings?view=graph-rest-1.0)| 
-|BasicDataSet_v0.MailFolder_v0|This table contains the mail folders from each user's mailbox. The schema for these entities corresponds to the [Microsoft Graph mail folders schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/mailfolder)|
-|BasicDataSet_v0.Manager_v0|This table contains user information for the manager of each user. The schema for these entities corresponds to [Microsoft Graph user schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/user)|
-|BasicDataSet_v0.DirectReport_v0|This table contains user information about the employees that directly report to each user. The schema for these entities corresponds to the [Microsoft Graph user schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/user)|
-|BasicDataSet_v0.User_v1|This table contains user information. The schema for these entities corresponds to the [Microsoft Graph user schema](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/user)|    
-
-To play around further with the Graph API, check the [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer)
+For information about the datasets supported through Microsoft Graph data connect, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-datasets) on the Microsoft Graph site. 
 
 ## ADF Sinks
-The following Sinks are supported for a copy activity with Office 365 as the source:
-- Azure Data Lake Storage Gen 1
-- Azure Storage Blob
-- Azure Data Lake Storage Gen 2
-
-Refer [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/tree/master/ARMTemplates) for samples of each sink type.
-
-A few additional important points to note are: 
-- The output files will be of format Json lines. The output format is fixed and there is no support for modifying the format of the output.
-- Service Principal authentication is the only supported authentication mechanism for all sink types in a copy activity with Office 365 as the source. 
-- When using Azure Storage Blob as the sink, you must ensure that your application has Storage Blob Data Contributor access to the Azure Storage Blob location. 
+For information about the datasets supported through Microsoft Graph data connect, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-datasets) on the Microsoft Graph site.  
 
 ## Policies
 The following Azure policies are supported for an Azure Managed Application built using Office 365 data:
@@ -182,32 +155,8 @@ In the `InputDataset`, you can add a `predicate` field under `typeProperties` of
 ```
 
 ## Data Regions
-Every data factory has a Azure Integration runtime that is auto resolved as the default behavior unless an Azure IR is explicitly defined. For the auto resolved Azure IR, the region will be location of the sink and if not detectable it will be the region of the data factory.
-Refer [here](https://docs.microsoft.com/en-us/azure/data-factory/concepts-integration-runtime#integration-runtime-location) to understand more details of how ADF computes the data movement region.
+For information about the datasets supported through Microsoft Graph data connect, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-datasets) on the Microsoft Graph site. 
 
-For connecting to Office 365, the data movement region determined above should be the same region where the **Office365Tenant** users' mailbox is located. Users' mailbox that are not located in the computed data movement region are dropped during extraction. In the event that none of the users' mailbox matches the azure data movement region, the pipeline will fail. Below is a mapping between the Office Region and the Azure Regions.
-
-| Office Region                    | Azure Region                                |
-|----------------------------------|---------------------------------------------|
-| **North America**                | EAST US                                     |
-|                                  | EAST US 2                                   |
-|                                  | Central US                                  |
-|                                  | North Central US                            |
-|                                  | South Central US                            |
-|                                  | West Central US                             | 
-|                                  | West US                                     |
-|                                  | West US 2                                   |  
-|                                                                                |
-| **Europe**                       | North Europe                                |
-|                                  | West Europe                                 |
-|                                                                                |
-| **Asia-Pacific**                 | East Asia                                   |
-|                                  | Southeast Asia                              |
-|                                                                                |
-| **Australia**                    | *Australia East                             |
-|                                  | *Australia Southeast                        |
-
-[*] - These regions only support blob as destination sink
 ## Integration with Privileged Access Management
 ### Overview
 Pipelines that copy data from Office 365 into Azure must be approved by a member of a data access request approver group. Refer [here](https://developer.microsoft.com/en-us/graph/docs/concepts/data-connect-get-started) on how to set up the data access approver group. Approvals persist for 6 months, and one approval is needed per copy activity in the pipeline. 
