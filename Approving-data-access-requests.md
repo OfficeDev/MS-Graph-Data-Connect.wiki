@@ -1,1 +1,3 @@
-Pipelines that extract data from Office 365 into Azure must be approved by a member of a data access request approver group. For information about how to approve, deny, or revoke Microsoft Graph data connect requests through Privileged Access Management, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-pam#approving-requests) on the Microsoft Graph site. 
+Pipelines that extract data from Office 365 into Azure must be approved by a member of a data access request approver group. 
+
+For information about how to approve, deny, or revoke Microsoft Graph data connect requests through Privileged Access Management, visit the [Microsoft Graph data connect documentation](https://docs.microsoft.com/en-us/graph/data-connect-pam#approving-requests) on the Microsoft Graph site. 
