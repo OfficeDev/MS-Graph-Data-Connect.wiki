@@ -1,4 +1,4 @@
-Before reaching out to us, review the [FAQ](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/FAQ), our [Troubleshooting topic](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Troubleshooting), and our [GitHub issues page](https://github.com/OfficeDev/MS-Graph-Data-Connect/issues) for an answer. 
+Before reaching out to us, review the [FAQ](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/FAQ), our [Troubleshooting topic](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Troubleshooting), and our [GitHub issues page](https://github.com/OfficeDev/MS-Graph-Data-Connect/issues) for an answer. If all else fails, reach out through Microsoft support. If you would like to ask about support for a new feature, use [UserVoice](https://microsoftgraph.uservoice.com/forums/920506-microsoft-graph-feature-requests?category_id=359581)
 
 Use the guidelines below when reaching out with some common questions.
 
