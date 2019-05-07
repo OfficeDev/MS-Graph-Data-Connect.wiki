@@ -6,10 +6,10 @@ Sample ARM templates are [here](https://github.com/OfficeDev/MS-Graph-Data-Conne
 
 ### I am running into `Privileged Access Management is not enabled for the tenant…`. How do I fix this?
 
-This is because your tenant has not opted in and enabled the Privileged Access Management feature. Please follow the instructions [here]()
+This is because your tenant has not opted in and enabled the Privileged Access Management feature. Please follow the instructions [here](https://docs.microsoft.com/en-us/graph/data-connect-get-started)
 
 ### I am running into `Invalid autnN type ...`
-Please make sure you are connecting to Exchange Online Powershell using multi-factor authentication. Please follow the instructions [here](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Approving-a-data-access-request).
+Please make sure you are connecting to Exchange Online Powershell using multi-factor authentication. Please follow the instructions [here](https://docs.microsoft.com/en-us/graph/data-connect-pam#approving-requests).
 You do not need to enable multi-factor authentication for your Office 365 organization in order to do this. Connecting with multi-factor authentication creates an OAuth token that is used by Privileged Access Management for signing your requests.
 
 ### I am running into `... is not digitally signed. You cannot run this script on the current`
