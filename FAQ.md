@@ -42,6 +42,6 @@ To get the AAD Id of the SPN, run the following command in Azure Powershell:
 
 ### I am running into something else?
 
-Please follow the guidelines here to reach out to us [Contact Us](https://github.com/OfficeDev/MS-Graph-Data-Connect/blob/master/docs/Contact-Us.md).
+Please follow the guidelines here to reach out to us [Contact Us](https://github.com/OfficeDev/MS-Graph-Data-Connect/wiki/Contact-Us).
 
 
